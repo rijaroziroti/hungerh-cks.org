@@ -39,11 +39,17 @@ const heroMarqueePills = [
   <div class="relative mx-auto flex max-w-6xl flex-col justify-center px-5">
     <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
       <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
+        <a
+          href={h.statusPillHref}
+          class="hero-status-pill inline-flex max-w-full items-center rounded-full border border-border/80 bg-muted/40 px-4 py-1.5 text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-foreground/95 backdrop-blur-sm transition-colors hover:border-primary/40 hover:bg-muted/60"
+        >
+          {h.statusPill}
+        </a>
         {h.eyebrow ? (
           <Badge variant="secondary" class="uppercase tracking-wider">{h.eyebrow}</Badge>
         ) : null}
 
-        <PageHeading title={heroHeading} id="hero-title" variant="hero" />
+        <PageHeading title={heroHeading} id="hero-title" variant="hero" class="page-heading--home" />
 
         <p class="max-w-xl text-sm leading-relaxed text-neutral-900 dark:text-neutral-300 md:text-base">
           {h.subtitle}

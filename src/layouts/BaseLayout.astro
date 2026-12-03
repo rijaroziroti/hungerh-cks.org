@@ -16,11 +16,9 @@ import {
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import JsonLd from '../components/JsonLd.astro';
-import SeoContextLinks from '../components/SeoContextLinks.astro';
 import SeoShareLinks from '../components/SeoShareLinks.astro';
 import responsiveDocumentCss from '../styles/responsive-document.css?raw';
 import { isRemoteAssetSrc } from '../utils/responsiveImage';
-import { getMetaKeywordsForPath } from '../config/seoKeywords';
 
 interface Props {
   title?: string;
@@ -31,6 +29,8 @@ interface Props {
   articlePublishedTime?: string;
   articleModifiedTime?: string;
   noindex?: boolean;
+  /** When set, replaces self-referencing canonical (e.g. /go/* → product page). */
+  canonicalPath?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -43,18 +43,22 @@ const {
   articlePublishedTime,
   articleModifiedTime,
   noindex = false,
+  canonicalPath,
   jsonLd,
 } = Astro.props;
 
-const canonical = canonicalUrl(Astro.url.pathname, SITE_ORIGIN);
-const metaKeywords = getMetaKeywordsForPath(Astro.url.pathname);
+const canonical = canonicalPath
+  ? canonicalUrl(canonicalPath, SITE_ORIGIN)
+  : canonicalUrl(Astro.url.pathname, SITE_ORIGIN);
 const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION as string | undefined;
 const bingSiteVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION as string | undefined;
 const ogImageUrl = absoluteAssetUrl(ogImage);
 const ogImageIsRemote = isRemoteAssetSrc(ogImageUrl);
 const showOgImageDimensions = !ogImageIsRemote || ogImageUrl === absoluteAssetUrl(DEFAULT_OG_IMAGE);
 const robotsContent = noindex
-  ? 'noindex, nofollow'
+  ? canonicalPath
+    ? 'noindex, follow'
+    : 'noindex, nofollow'
   : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 ---
 
@@ -76,7 +80,6 @@ const robotsContent = noindex
     <style is:global set:html={responsiveDocumentCss}></style>
     <title>{title}</title>
     <meta name="description" content={description} />
-    {metaKeywords ? <meta name="keywords" content={metaKeywords} /> : null}
     <meta name="author" content={t.site.name} />
     {
       googleSiteVerification?.trim() && (
@@ -163,9 +166,8 @@ const robotsContent = noindex
     <main id="main-content">
       <slot />
     </main>
-    <SeoContextLinks pathname={Astro.url.pathname} />
     <SeoShareLinks pageTitle={title} pathname={Astro.url.pathname} pageUrl={canonical} />
-    <Footer />
+    <Footer pathname={Astro.url.pathname} />
     <script>
       import '../scripts/site.ts';
     </script>

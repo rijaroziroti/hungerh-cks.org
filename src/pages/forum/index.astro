@@ -12,7 +12,7 @@ import PageHeading from '../../components/PageHeading.astro';
 import { breadcrumbSchema, collectionPageSchema, organizationSchema } from '../../utils/schema';
 
 const seo = resolvePageSeo('/forum/');
-const forumH1 = getPageH1('/forum/', 'Squad Hacks Forum — ESP, Aimbot & Loader Help');
+const forumH1 = getPageH1('/forum/', 'Hunger Cheats Forum: ESP, Aimbot & Loader Tips');
 const breadcrumbs = [{ name: 'Home', path: '/' }, { name: 'Forum', path: '/forum/' }];
 const categoryKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
 const sourceTimestamp = (path?: string) => {
@@ -35,7 +35,8 @@ const sourceTimestamp = (path?: string) => {
           <p class="section-header__eyebrow">Community forum</p>
           <PageHeading title={forumH1} variant="page" class="forum-hero__title" />
           <p class="forum-hero__copy">
-            Player threads on ESP presets, loader headaches, patch days, and public server habits. Not official Offworld support, just folks who bought the same tiers.
+            Real buyer threads about delivery delays, Windows setup, patch-day status, HWID swaps and support tickets.
+            This board complements our long-form blog guides: indexed Q&amp;A threads link back to setup and tier pillars when you need a quick answer.
           </p>
           <div class="forum-intro">
             <p>
@@ -135,7 +136,7 @@ const sourceTimestamp = (path?: string) => {
             <ol><li>Keep it friendly and constructive</li><li>Stay on topic and add context</li><li>Mark spoilers and sensitive content</li></ol>
             <a href="#community-guidelines">Read the full guidelines <Icon name="arrowRight" size={14} /></a>
           </section>
-          <p class="forum-sidebar-foot">About · Guidelines · Privacy · Terms<br />© {new Date().getFullYear()} cheatssquad.net</p>
+          <p class="forum-sidebar-foot">About · Guidelines · Privacy · Terms<br />© {new Date().getFullYear()} hungerhacks.org</p>
         </aside>
       </div>
     </div>

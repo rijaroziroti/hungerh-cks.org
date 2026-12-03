@@ -1,8 +1,8 @@
 /**
- * Product & hero screenshots — Squad gallery (Supabase seo-media-library).
+ * Product & hero screenshots — Hunger gallery (Supabase seo-media-library).
  */
 
-import { SQUAD_SUPABASE_IMAGES } from './media';
+import { HUNGER_HERO_IMAGES } from './media';
 
 export interface GallerySlideConfig {
   id: string;
@@ -12,27 +12,27 @@ export interface GallerySlideConfig {
   captionDesc: string;
 }
 
-/** Three unique Squad shots — never duplicate src in one gallery. */
+/** Three unique Hunger shots — never duplicate src in one gallery. */
 export const PRODUCT_GALLERY_SLIDES: GallerySlideConfig[] = [
   {
     id: 'awareness',
-    src: SQUAD_SUPABASE_IMAGES[4]!,
-    alt: 'Squad player ESP boxes and names on live gameplay',
+    src: HUNGER_HERO_IMAGES[4]!,
+    alt: 'Hunger player ESP boxes and names on live gameplay',
     caption: 'Player ESP',
-    captionDesc: 'Track squads, tickets, and third parties before you take a fight.',
+    captionDesc: 'Track players and third parties before you take a fight.',
   },
   {
     id: 'combat',
-    src: SQUAD_SUPABASE_IMAGES[6]!,
-    alt: 'Squad Pro ESP and aim assist during infantry push',
+    src: HUNGER_HERO_IMAGES[7]!,
+    alt: 'Hunger Pro aimbot and ESP during a live firefight',
     caption: 'Combat overlay',
-    captionDesc: 'Pro smoothing, threat lines, and recoil control for close-range trades.',
+    captionDesc: 'Pro smoothing, threat lines, and recoil help in close fights.',
   },
   {
     id: 'world',
-    src: SQUAD_SUPABASE_IMAGES[5]!,
-    alt: 'Squad wallhack with radar and supply ESP markers',
-    caption: 'Radar & loot ESP',
+    src: HUNGER_HERO_IMAGES[5]!,
+    alt: 'Hunger wallhack with radar and loot ESP markers',
+    caption: 'Radar and loot ESP',
     captionDesc: 'Read rotations and nearby threats without leaving your cap.',
   },
 ];
@@ -69,8 +69,8 @@ export const HERO_GALLERY_IDS: ProductGalleryId[] = ['awareness', 'combat', 'wor
 
 /** Assist-focused slide for combat tools / Pro product marketing (optional fourth slot). */
 export const PRODUCT_SCRIPT_PREVIEW = {
-  src: SQUAD_SUPABASE_IMAGES[3]!,
-  alt: 'Squad cheat overlay on live gameplay with readable HUD',
+  src: HUNGER_HERO_IMAGES[6]!,
+  alt: 'Hunger cheat overlay showcase with ESP and search on live gameplay',
   caption: 'Loader in action',
-  captionDesc: 'Toggle ESP, radar, and aim options from one desktop loader after checkout.',
+  captionDesc: 'Toggle ESP, radar, and aim options from the desktop loader after checkout.',
 };

@@ -33,9 +33,16 @@ const statusLabel = /available|online/i.test(product.badge) ? 'Status-checked bu
       </Badge>
     )
   }
+    {
+      product.kind === 'tier' && (
+        <Badge tone="primary" appearance="outline" size="sm" class="gap-1 uppercase tracking-wide">
+          Hunger cheats
+        </Badge>
+      )
+    }
     <Badge tone="primary" appearance="outline" size="sm" class="gap-1">
       <Icon name="compatSteam" size={12} />
-      squad
+      Hunger PC
     </Badge>
     <Badge tone="success" appearance="soft" size="sm" class="gap-1">
       <Icon name="shieldCheck" size={12} />

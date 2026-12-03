@@ -3,52 +3,53 @@
   "updated": "2026-11-27",
   "p1": [
   {
-    "keyword": "squad radar hack",
-    "url": "/products/squad-hacks/lite/",
+    "keyword": "hunger radar hack",
+    "url": "/products/hunger-hacks/lite/",
     "intent": "commercial"
   },
   {
-    "keyword": "minimap esp squad",
+    "keyword": "minimap esp hunger",
     "url": "/blog/esp/",
     "intent": "informational"
   },
   {
-    "keyword": "squad triggerbot settings",
+    "keyword": "hunger triggerbot settings",
     "url": "/blog/script/",
     "intent": "informational"
   },
   {
-    "keyword": "squad dma cheats",
-    "url": "/products/squad-hacks/cloud-dma/",
+    "keyword": "hunger dma cheats",
+    "url": "/products/hunger-hacks/cloud-dma/",
     "intent": "commercial"
   },
   {
-    "keyword": "cloud dma squad",
-    "url": "/products/squad-hacks/cloud-dma/",
-    "intent": "commercial"
+    "keyword": "cloud dma hunger",
+    "url": "/products/hunger-hacks/cloud-dma/",
+    "intent": "commercial",
+    "note": "Indexed product page; partner checkout on CTA — not /go/cloud-dma/"
   }
 ],
   "p2": [
   "aimbot vs esp vs wallhack"
 ],
   "added_on_site_2026_11_27": [
-  "squad weapon esp",
-  "squad deathbox esp",
-  "squad map hack",
-  "squad no recoil",
-  "best squad cheats 2026",
-  "squad skeleton esp",
-  "squad box esp",
-  "squad soft aim settings",
-  "javelin squad cheats",
-  "squad hack price",
-  "shield esp squad",
-  "health bar esp squad",
-  "undetected squad cheats",
-  "undetected squad hacks"
+  "hunger weapon esp",
+  "hunger deathbox esp",
+  "hunger map hack",
+  "hunger no recoil",
+  "best hunger cheats 2026",
+  "hunger skeleton esp",
+  "hunger box esp",
+  "hunger soft aim settings",
+  "hunger cheats",
+  "hunger hack price",
+  "shield esp hunger",
+  "health bar esp hunger",
+  "undetected hunger cheats",
+  "undetected hunger hacks"
 ],
   "gsc_checklist": [
-    "Add property https://cheatssquad.net",
+    "Add property https://hungerhacks.org",
     "Submit sitemap-index.xml",
     "After 14 days, export top 50 queries",
     "Compare queries to docs/seo-inventory.csv h1 column",

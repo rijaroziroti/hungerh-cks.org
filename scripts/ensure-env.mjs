@@ -17,7 +17,7 @@ const template = fs.existsSync(examplePath)
   : '';
 const body =
   template.trim() +
-  `\n\nSITE_ORIGIN=https://cheatssquad.net\nSITEMAP_ORIGIN=https://cheatssquad.net\n# INDEXNOW_KEY optional — lean builds use config/indexnow-key.txt\nINDEXNOW_KEY=${key}\nINDEXNOW_HOST=cheatssquad.net\n# Real GA4 ID only (placeholder values are ignored at build)\nPUBLIC_GA_MEASUREMENT_ID=\n`;
+  `\n\nSITE_ORIGIN=https://hungerhacks.org\nSITEMAP_ORIGIN=https://hungerhacks.org\n# INDEXNOW_KEY optional — lean builds use config/indexnow-key.txt\nINDEXNOW_KEY=${key}\nINDEXNOW_HOST=hungerhacks.org\n# Real GA4 ID only (placeholder values are ignored at build)\nPUBLIC_GA_MEASUREMENT_ID=\n`;
 
 fs.writeFileSync(envPath, body, 'utf8');
 console.log(`Created .env with INDEXNOW_KEY=${key}`);

@@ -4,4 +4,26 @@ Disallow: /go/
 Disallow: /404.html
 Disallow: /404/
 
-Sitemap: https://cheatssquad.net/sitemap-index.xml
+# LLM / AI crawler policy: https://hungerhacks.org/llms.txt
+
+User-agent: GPTBot
+Allow: /
+Disallow: /go/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /go/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /go/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /go/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /go/
+
+Sitemap: https://hungerhacks.org/sitemap-index.xml

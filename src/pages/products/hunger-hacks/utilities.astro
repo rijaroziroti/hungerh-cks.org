@@ -10,7 +10,6 @@ import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import { productPath } from '../../../utils/path';
 import { Button } from '@/components/starwind/button';
 import { Prose } from '@/components/starwind/prose';
-import SeoRelatedLinks from '../../../components/SeoRelatedLinks.astro';
 import { checkoutPath } from '../../../config/checkout';
 import { externalLinkProps } from '../../../utils/externalLink';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/starwind/card';
@@ -24,22 +23,22 @@ import {
 } from '@/components/starwind/table';
 
 const utilities = productPages.filter((p) => p.kind === 'utility');
-const seo = resolvePageSeo('/products/squad-hacks/utilities/');
-const seoEntry = getPageSeoEntry('/products/squad-hacks/utilities/');
-const utilitiesH1 = seoEntry?.h1 ?? 'Squad Cheat Utilities — HWID, UGC & Skin Changer';
+const seo = resolvePageSeo('/products/hunger-hacks/utilities/');
+const seoEntry = getPageSeoEntry('/products/hunger-hacks/utilities/');
+const utilitiesH1 = seoEntry?.h1 ?? 'Hunger Cheat Utilities — HWID, UGC & Skin Changer';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
-  { name: 'Compare utilities', path: '/products/squad-hacks/utilities/' },
+  { name: 'Compare utilities', path: '/products/hunger-hacks/utilities/' },
 ];
 
-const checkout = checkoutPath('squad');
+const checkout = checkoutPath('hunger');
 const checkoutAttrs = externalLinkProps(checkout);
 
 const utilityUseCases: Record<string, string> = {
   'hwid-spoofer': 'New PC or hardware flag after a ban—reset how your machine appears before a new account.',
   ugc: 'Structured appeal and account recovery workflows when access is restricted.',
-  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every Squad cosmetic locally.',
+  'unlock-all': 'Local cosmetic preview and loadouts without unlocking every Hunger cosmetic locally.',
 };
 ---
 
@@ -50,7 +49,7 @@ const utilityUseCases: Record<string, string> = {
     webPageSchema({
       name: utilitiesH1,
       description: seo.description,
-      url: '/products/squad-hacks/utilities/',
+      url: '/products/hunger-hacks/utilities/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -70,23 +69,23 @@ const utilityUseCases: Record<string, string> = {
         <p class="text-lg text-muted-foreground">
           Cheat utility comparison for PC—match HWID Spoofer or UGC recovery to your ban or appeal goal before checkout.
           For Loadout preview and Unlock All, see the{' '}
-          <a href="/products/squad-hacks/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
+          <a href="/products/hunger-hacks/unlock-all/" class="text-primary underline-offset-2 hover:underline">Unlock All product page</a>.
         </p>
       </header>
 
       <Prose class="mt-8 max-w-none text-muted-foreground">
         <h2>When to buy HWID Spoofer or UGC instead of an access plan</h2>
         <p>
-          HWID Spoofer helps when anti-cheat flagged your machine. UGC tools organize appeals when Squad account or EAC
+          HWID Spoofer helps when anti-cheat flagged your machine. UGC tools organize appeals when Hunger account or EAC
           access is restricted. Cosmetic previews live on the{' '}
-          <a href="/products/squad-hacks/unlock-all/">Unlock All / Loadout preview</a> page. Combat access (combat and utility listings)
+          <a href="/products/hunger-hacks/unlock-all/">Unlock All / Loadout preview</a> page. Combat access (combat and utility listings)
           are on the <a href={productHub.path}>products hub</a> when you need ESP or script.
         </p>
         <h3>How checkout works</h3>
         <p>
           Open a utility product page for screenshots and requirements, then use Get access on that page for secure
-          checkout. Need combat modules too? Compare the <a href="/products/squad-hacks/pro/">Pro</a> or read{' '}
-          <a href="/blog/features/">the features guide</a> before you buy.
+          checkout. Need combat modules too? Compare the <a href="/products/hunger-hacks/pro/">Pro</a> or read{' '}
+          <a href="/blog/hunger-hacks-features/">the features guide</a> before you buy.
         </p>
       </Prose>
 
@@ -142,7 +141,6 @@ const utilityUseCases: Record<string, string> = {
         <Button as="a" href={productHub.path} variant="outline">Back to products</Button>
       </div>
 
-      <SeoRelatedLinks title="Shop Squad hacks & utilities" />
     </div>
   </section>
 </BaseLayout>

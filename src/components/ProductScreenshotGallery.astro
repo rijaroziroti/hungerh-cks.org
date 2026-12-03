@@ -25,7 +25,7 @@ interface Props {
 const {
   images,
   id = 'product-screenshots',
-  tierLabel = 'Squad',
+  tierLabel = 'Hunger',
   badge = 'Live',
   minimal = false,
   showcase = false,
@@ -85,7 +85,7 @@ const mainImageSizes = showcase ? showcaseMainSizes : mainSizes;
             loading="eager"
             fetchPriority="high"
             sizes={mainImageSizes}
-            class="product-gallery-v2__image aspect-video w-full object-cover"
+            class="product-gallery-v2__image aspect-video w-full object-contain object-center bg-muted/20"
           />
         </div>
         {
@@ -165,7 +165,7 @@ const mainImageSizes = showcase ? showcaseMainSizes : mainSizes;
                 widths={THUMB_IMAGE_WIDTHS}
                 loading="lazy"
                 sizes="120px"
-                class="size-full object-cover"
+                class="size-full object-contain object-center bg-muted/20"
               />
             </span>
             {

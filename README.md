@@ -1,10 +1,10 @@
-# cheatssquad.net (Squad Hacks)
+# hungerhacks.org (Hunger Hacks)
 
-Static marketing site for **Squad** PC hacks — built with [Astro](https://astro.build).
+Static marketing site for **Hunger** PC hacks — built with [Astro](https://astro.build).
 
-**Canonical domain:** `https://cheatssquad.net`
+**Canonical domain:** `https://hungerhacks.org`
 
-Squad-focused site only — no other game titles in product copy.
+Hunger-focused site only — no other game titles in product copy.
 
 ## Develop
 
@@ -22,7 +22,7 @@ npm run build
 
 ## Course submission (≤100 MB per file)
 
-Zip **this folder** (`che-tssquad.net-main`). Exclude `node_modules/`, `dist/`, and `.git/` (recipients run `npm install` then `npm run build:lean`).
+Zip **this folder only** (`hungerh-cks.org-main`). Do **not** include sibling game folders from `Downloads/`. Exclude `node_modules/`, `dist/`, and `.git/` (recipients run `npm install` then `npm run build:lean`).
 
 ```bash
 npm run submission:size

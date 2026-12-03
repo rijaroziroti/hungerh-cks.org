@@ -32,8 +32,12 @@ export function parseSeoFromTs(relPath) {
       slice.match(/description:\s*\n\s*'((?:\\'|[^'])*)'/)?.[1] ??
       slice.match(/description:\s*'((?:\\'|[^'])*)'/)?.[1];
     const descriptionText = description?.replace(/\\'/g, "'");
-    let h1 = slice.match(/h1:\s*'((?:\\'|[^'])*)'/)?.[1]?.replace(/\\'/g, "'");
-    if (!h1 && /h1:\s*HOME_HERO_H1/.test(slice)) h1 = getHomeHeroH1();
+    let h1 = '';
+    if (/h1:\s*HOME_HERO_H1/.test(slice)) {
+      h1 = getHomeHeroH1();
+    } else {
+      h1 = slice.match(/h1:\s*'((?:\\'|[^'])*)'/)?.[1]?.replace(/\\'/g, "'") ?? '';
+    }
     if (title && descriptionText) {
       entries.push({ route, title, description: descriptionText, h1: h1 ?? '' });
     }

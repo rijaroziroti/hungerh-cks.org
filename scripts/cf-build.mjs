@@ -3,8 +3,8 @@ import { loadDotEnv } from './load-dotenv.mjs';
 
 loadDotEnv();
 
-/** Cloudflare Builds: bake canonical URLs for cheatssquad.net (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
-const productionOrigin = 'https://cheatssquad.net';
+/** Cloudflare Builds: bake canonical URLs for hungerhacks.org (override with SITE_ORIGIN / SITEMAP_ORIGIN in CI if needed). */
+const productionOrigin = 'https://hungerhacks.org';
 process.env.SITE_ORIGIN ||= productionOrigin;
 process.env.SITEMAP_ORIGIN ||= productionOrigin;
 

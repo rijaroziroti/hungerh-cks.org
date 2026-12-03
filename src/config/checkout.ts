@@ -1,10 +1,10 @@
-import { CHECKOUT_URLS, SQUAD_CHECKOUT_URL } from './checkout-redirects.mjs';
+import { CHECKOUT_URLS, HUNGER_CHECKOUT_URL } from './checkout-redirects.mjs';
 
 /** Partner checkout destinations (affiliate). */
 export const CHECKOUT = CHECKOUT_URLS;
 
 /** All Get access / Buy CTAs use this URL. */
-export const PRIMARY_CHECKOUT_URL = SQUAD_CHECKOUT_URL;
+export const PRIMARY_CHECKOUT_URL = HUNGER_CHECKOUT_URL;
 
 /** @deprecated Use PRIMARY_CHECKOUT_URL */
 export const ZADEYO_CHECKOUT_URL = PRIMARY_CHECKOUT_URL;
@@ -13,7 +13,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  squad: 'squad',
+  hunger: 'hunger',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
   ugc: 'ugc',
@@ -25,22 +25,22 @@ export const CHECKOUT_SLUG_TO_PRODUCT = Object.fromEntries(
 ) as Record<string, CheckoutProduct>;
 
 /** Partner checkout URL for visible “Get access” / buy CTAs (same tab — no target=_blank). */
-export function checkoutPath(product: CheckoutProduct = 'squad'): string {
+export function checkoutPath(product: CheckoutProduct = 'hunger'): string {
   return CHECKOUT[product];
 }
 
 /** Internal /go/* path (blog links, bookmarks); 302 via public/_redirects. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'squad'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'hunger'): string {
   return `/go/${CHECKOUT_SLUGS[product]}/`;
 }
 
 /** Alias used by /go/[slug] static redirect pages. */
-export function checkoutExternalUrl(product: CheckoutProduct = 'squad'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'hunger'): string {
   return CHECKOUT[product];
 }
 
 /** Default product checkout redirect (replaces legacy Support CTAs). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('squad');
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('hunger');
 
 /** Map internal product slugs to checkout redirect paths. */
 export function checkoutForSlug(slug: string): string {
@@ -57,7 +57,7 @@ export function checkoutForSlug(slug: string): string {
     case 'lite':
     case 'pro':
     default:
-      return checkoutPath('squad');
+      return checkoutPath('hunger');
   }
 }
 
@@ -94,12 +94,12 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('%2Fproducts%2Fsquad') ||
-    href.includes('/products/squad') ||
-    href.includes('%2Fproducts%2Fsquad') ||
-    href.includes('/products/squad')
+    href.includes('%2Fproducts%2Fhunger') ||
+    href.includes('/products/hunger') ||
+    href.includes('%2Fproducts%2Fhunger') ||
+    href.includes('/products/hunger')
   ) {
-    return checkoutPath('squad');
+    return checkoutPath('hunger');
   }
 
   return href;

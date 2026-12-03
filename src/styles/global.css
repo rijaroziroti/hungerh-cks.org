@@ -422,7 +422,7 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
   color: var(--primary-foreground);
 }
 
-/* Navbar corner: Squad mark, then squad HACKS on hover — no frame/box */
+/* Navbar corner: Hunger mark, then hunger HACKS on hover — no frame/box */
 .brand-corner {
   position: relative;
   z-index: 60;

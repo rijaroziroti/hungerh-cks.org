@@ -12,6 +12,7 @@ import { getPageSeoEntry } from '../../config/pageSeo';
 import { normalizeDocumentTitle, resolvePageSeo } from '../../config/seo';
 import { breadcrumbSchema, webPageSchema } from '../../utils/schema';
 import { externalLinkProps } from '../../utils/externalLink';
+import { GO_CANONICAL_BY_PRODUCT } from '../../config/goCanonical';
 
 export function getStaticPaths() {
   return Object.values(CHECKOUT_SLUGS).map((slug) => ({ params: { slug } }));
@@ -29,13 +30,14 @@ const seoEntry = getPageSeoEntry(path);
 const seo = resolvePageSeo(path);
 const title = seoEntry?.title ? normalizeDocumentTitle(seoEntry.title) : seo.title;
 const description = seoEntry?.description ?? seo.description;
-const h1 = seoEntry?.h1 ?? 'Secure checkout — Squad products';
+const h1 = seoEntry?.h1 ?? 'Secure checkout — Hunger products';
 const destination = checkoutExternalUrl(product);
 const checkoutLink = externalLinkProps(destination);
+const productHref = GO_CANONICAL_BY_PRODUCT[product];
 const breadcrumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Products', path: '/products/squad-hacks/' },
-  { name: 'Checkout', path },
+  { name: 'Products', path: '/products/hunger-hacks/' },
+  { name: 'Checkout', path: productHref },
 ];
 ---
 
@@ -43,6 +45,7 @@ const breadcrumbs = [
   title={title}
   description={description}
   noindex={true}
+  canonicalPath={productHref}
   jsonLd={[
     webPageSchema({ name: h1, description, url: path }),
     breadcrumbSchema(breadcrumbs),
@@ -55,7 +58,7 @@ const breadcrumbs = [
       <p class="text-muted-foreground leading-relaxed">{description}</p>
     </header>
     <p class="mt-6 text-sm text-muted-foreground">
-      Checkout runs on our secure partner site. You stay on cheatssquad.net until you choose to continue.
+      Checkout runs on our secure partner site. You stay on hungerhacks.org until you choose to continue.
     </p>
     <p class="mt-8">
       <a

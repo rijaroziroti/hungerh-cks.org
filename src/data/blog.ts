@@ -3,7 +3,7 @@ import { blogPosts as rawBlogPosts } from './blog/posts';
 import { injectHumanSeoSections } from './blog/humanSeoSections';
 import { resolveBlogPostImage } from '../config/media';
 
-/** Blog cards and articles use Squad screenshots from the Supabase media library. */
+/** Blog cards and articles use Hunger screenshots from the Supabase media library. */
 export const blogPosts = rawBlogPosts.map((post) => ({
   ...post,
   image: resolveBlogPostImage(post.slug),

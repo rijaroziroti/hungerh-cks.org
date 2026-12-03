@@ -49,7 +49,7 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
         <CarouselItem class="basis-full">
           <figure
             class:list={[
-              isHero ? 'aspect-[16/10] overflow-hidden rounded-lg bg-muted/30' : 'overflow-hidden rounded-lg',
+              isHero ? 'aspect-video overflow-hidden rounded-lg bg-black' : 'overflow-hidden rounded-lg',
             ]}
           >
             <ResponsiveImage
@@ -62,7 +62,7 @@ const imageWidths = isHero ? HERO_IMAGE_WIDTHS : undefined;
               fetchPriority={isHero && i === 0 ? 'high' : undefined}
               sizes={imageSizes}
               desktopOnly={desktopOnly}
-              class={isHero ? 'h-full w-full object-cover' : undefined}
+              class={isHero ? 'block h-full w-full object-cover object-center' : undefined}
             />
             {(img.caption || img.captionDesc) && (
               <figcaption class:list={['mt-2 px-1 text-sm text-muted-foreground', isHero && 'sr-only']}>

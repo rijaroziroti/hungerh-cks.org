@@ -1,20 +1,20 @@
 # P1 keyword gaps — validation tracker (global English)
 
-Use this after `cheatssquad.net` is live in Google Search Console and Bing Webmaster.
+Use this after `hungerhacks.org` is live in Google Search Console and Bing Webmaster.
 
 ## P1 terms (on-site targets)
 
 | Keyword / phrase | Target URL | SEO updated | GSC impressions (week 4) | Notes |
 |------------------|------------|-------------|--------------------------|-------|
-| squad radar hack | `/products/squad-hacks/lite/` | yes | | 2D radar on Lite |
-| minimap esp squad | `/blog/esp/` | yes | | Same overlay family as radar |
-| squad triggerbot settings | `/blog/script/` | yes | | Pro module only |
-| squad dma cheats | `/products/squad-hacks/cloud-dma/` | yes | | Separate from Lite/Pro |
-| cloud dma squad | `/go/cloud-dma/` | yes | | Checkout intent |
+| hunger radar hack | `/products/hunger-hacks/lite/` | yes | | 2D radar on Lite |
+| minimap esp hunger | `/blog/esp/` | yes | | Same overlay family as radar |
+| hunger triggerbot settings | `/blog/script/` | yes | | Pro module only |
+| hunger dma cheats | `/products/hunger-hacks/cloud-dma/` | yes | | Separate from Lite/Pro |
+| cloud dma hunger | `/products/hunger-hacks/cloud-dma/` | yes | | Indexed product page (checkout via partner link on page) |
 
 ## Directional demand (not volume data)
 
-Industry traffic studies group Squad with other live-service shooters; cheat-intent searches exist but volume varies by season. Treat Semrush/Ahrefs exports as the source of truth—this repo does not store paid volume numbers.
+Industry traffic studies group Hunger with other live-service shooters; cheat-intent searches exist but volume varies by season. Treat Semrush/Ahrefs exports as the source of truth—this repo does not store paid volume numbers.
 
 ## How to validate volume (manual)
 
@@ -26,15 +26,15 @@ Industry traffic studies group Squad with other live-service shooters; cheat-int
 
 ## P2 (next pass)
 
-- squad no recoil vs recoil control
-- squad weapon esp / loot esp filters
-- best squad cheats 2026
+- hunger no recoil vs recoil control
+- hunger weapon esp / loot esp filters
+- best hunger cheats 2026
 - difference aimbot esp wallhack (FAQ + `/faq/`)
 
 ## P3 (avoid as primary)
 
-- undetected squad hack
-- eac bypass squad
+- undetected hunger hack
+- eac bypass hunger
 - kd boost / guaranteed rank
 
 Use only in honest ban-risk or “what sellers claim” context.

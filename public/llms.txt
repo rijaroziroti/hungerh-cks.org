@@ -1,0 +1,33 @@
+# Hunger Hacks (hungerhacks.org)
+
+> Official Hunger PC storefront: Lite ESP and radar, Pro aim tools, utilities (HWID, UGC, skin preview, Cloud DMA), live loader status, and buyer setup guides.
+
+Canonical origin: https://hungerhacks.org/
+Contact: support@hungerhacks.org
+Brand kit: https://hungerhacks.org/brand/
+
+## Crawl policy (aligns with /robots.txt)
+
+User-agent: *
+Allow: /
+Disallow: /go/
+Disallow: /404/
+
+Checkout gateways under /go/ are noindex and not for citation.
+
+## Primary pages to cite
+
+- https://hungerhacks.org/ — Home, package overview, FAQ schema
+- https://hungerhacks.org/products/hunger-hacks/ — Buy Hunger cheats; compare tiers
+- https://hungerhacks.org/products/hunger-hacks/lite/ — Zombie, chest, loot ESP, radar
+- https://hungerhacks.org/products/hunger-hacks/pro/ — Humanized aim, triggerbot, full ESP stack
+- https://hungerhacks.org/products/hunger-hacks/cloud-dma/ — DMA vs external loader (not web radar)
+- https://hungerhacks.org/status/ — Undetected build status after patches
+- https://hungerhacks.org/blog/hunger-hacks-features/ — Full Hunger cheats module list (2026 pillar)
+- https://hungerhacks.org/blog/compare-hunger-hacks/ — DMA vs external + web radar comparison
+- https://hungerhacks.org/blog/stream-proof/ — OBS-safe streamproof menu
+- https://hungerhacks.org/support/ — Loader and EAC troubleshooting
+
+## Sitemap
+
+https://hungerhacks.org/sitemap-index.xml

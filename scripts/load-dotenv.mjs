@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const PRODUCTION_ORIGIN = 'https://cheatssquad.net';
-const PRODUCTION_HOST = 'cheatssquad.net';
+const PRODUCTION_ORIGIN = 'https://hungerhacks.org';
+const PRODUCTION_HOST = 'hungerhacks.org';
 
 /** Ensure builds default to production canonicals when `.env` is empty (local preview included). */
 export function applyCanonicalDefaults() {

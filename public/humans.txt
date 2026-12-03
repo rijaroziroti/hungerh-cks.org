@@ -1,7 +1,8 @@
 /* TEAM */
-Squad Hacks — cheatssquad.net
-Contact: support@cheatssquad.net
-Brand kit: https://cheatssquad.net/brand/
+Hunger Hacks — hungerhacks.org
+Contact: support@hungerhacks.org
+Brand kit: https://hungerhacks.org/brand/
+LLM policy: https://hungerhacks.org/llms.txt
 
 /* THANKS */
-Squad players who leave honest reviews and cite our setup guides.
+Hunger players who leave honest reviews and cite our setup guides.

@@ -131,12 +131,12 @@ function initThemeMetaColor() {
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
 }
 
-function initSquadVsLegit() {
-  document.querySelectorAll('[data-squad-vs-legit]').forEach((root) => {
-    if (root.getAttribute('data-squad-vs-legit-bound') === 'true') return;
-    root.setAttribute('data-squad-vs-legit-bound', 'true');
+function initHungerVsLegit() {
+  document.querySelectorAll('[data-hunger-vs-legit]').forEach((root) => {
+    if (root.getAttribute('data-hunger-vs-legit-bound') === 'true') return;
+    root.setAttribute('data-hunger-vs-legit-bound', 'true');
 
-    const cells = root.querySelectorAll<HTMLButtonElement>('[data-squad-vs-legit-cell]');
+    const cells = root.querySelectorAll<HTMLButtonElement>('[data-hunger-vs-legit-cell]');
     if (!cells.length) return;
 
     const select = (target: HTMLButtonElement) => {
@@ -206,7 +206,7 @@ function bootSite() {
   initFonts();
   initFaqFilters();
   initSupportPlaybook();
-  initSquadVsLegit();
+  initHungerVsLegit();
   initNavHighlight();
   initInPageScroll();
   initProductDescToggle();

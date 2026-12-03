@@ -9,10 +9,10 @@ import PageHeading from '../components/PageHeading.astro';
 import { getPageH1, getPageSeoEntry } from '../config/pageSeo';
 import { resolvePageSeo } from '../config/seo';
 
-const checkout = checkoutPath('squad');
+const checkout = checkoutPath('hunger');
 const checkoutAttrs = externalLinkProps(checkout);
 const seo = resolvePageSeo('/404/');
-const pageH1 = getPageH1('/404/', 'Page Not Found — Back to Squad Hacks');
+const pageH1 = getPageH1('/404/', 'Page Not Found: Back to Hunger Hacks');
 ---
 
 <BaseLayout
@@ -29,7 +29,7 @@ const pageH1 = getPageH1('/404/', 'Page Not Found — Back to Squad Hacks');
         class="mt-3"
       />
       <p class="mt-4 text-muted-foreground">
-        That Squad Hacks URL does not exist or may have moved. Return home or shop ESP, script and utility products.
+        That link is gone or moved. Head home, check status, or browse Lite, Pro, and utilities.
       </p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
         <Button as="a" href={ROUTES.home} variant="primary">

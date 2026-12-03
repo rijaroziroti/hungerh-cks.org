@@ -19,8 +19,8 @@ function escapeCsv(value) {
 function primaryKeywords(title, h1) {
   const combined = `${title} ${h1}`.toLowerCase();
   const terms = [
-    'squad cheats',
-    'squad hacks',
+    'hunger cheats',
+    'hunger hacks',
     'esp',
     'aimbot',
     'wallhack',

@@ -42,6 +42,21 @@
   letter-spacing: 0.09em;
 }
 
+.page-heading--home .page-heading__primary,
+.page-heading--home .page-heading__secondary {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.page-heading--home .page-heading__primary {
+  font-weight: 800;
+}
+
+.page-heading--home .page-heading__secondary {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 /* Blog / forum article */
 .page-heading--article .page-heading__primary {
   font-size: clamp(1.75rem, 4vw, 2.5rem);
@@ -76,4 +91,16 @@ h2.section-header__title,
   text-transform: uppercase;
   text-wrap: balance;
   color: var(--primary);
+}
+
+.section-header__display-title {
+  margin: 0;
+  font-family: var(--font-heading, ui-sans-serif, system-ui, sans-serif);
+  font-size: clamp(1.75rem, 3.8vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  text-wrap: balance;
+  color: var(--foreground);
 }

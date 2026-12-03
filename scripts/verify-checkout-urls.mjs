@@ -1,5 +1,5 @@
 import {
-  SQUAD_CHECKOUT_URL,
+  HUNGER_CHECKOUT_URL,
   HWID_SPOOFER_CHECKOUT_URL,
   UGC_CHECKOUT_URL,
   CLOUD_DMA_CHECKOUT_URL,
@@ -8,7 +8,7 @@ import {
 } from '../src/config/checkout-redirects.mjs';
 
 const expected = {
-  squad: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fsquad&sf=zadeyo',
+  hunger: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhunger&sf=zadeyo',
   skinChanger: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo',
   hwidSpoofer: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo',
   ugc: 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo',
@@ -24,7 +24,7 @@ for (const [key, url] of Object.entries(expected)) {
 }
 
 const singles = [
-  ['SQUAD_CHECKOUT_URL', SQUAD_CHECKOUT_URL, expected.squad],
+  ['HUNGER_CHECKOUT_URL', HUNGER_CHECKOUT_URL, expected.hunger],
   ['SKIN_CHANGER_CHECKOUT_URL', SKIN_CHANGER_CHECKOUT_URL, expected.skinChanger],
   ['HWID_SPOOFER_CHECKOUT_URL', HWID_SPOOFER_CHECKOUT_URL, expected.hwidSpoofer],
   ['UGC_CHECKOUT_URL', UGC_CHECKOUT_URL, expected.ugc],

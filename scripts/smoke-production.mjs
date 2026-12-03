@@ -1,12 +1,12 @@
 /**
- * Post-deploy smoke tests for cheatssquad.net (DNS must resolve from this runner).
+ * Post-deploy smoke tests for hungerhacks.org (DNS must resolve from this runner).
  */
 import { loadDotEnv } from './load-dotenv.mjs';
 import { resolveIndexNowKey } from './resolve-indexnow-key.mjs';
 
 loadDotEnv();
 
-const origin = (process.env.SITE_ORIGIN || 'https://cheatssquad.net').replace(/\/$/, '');
+const origin = (process.env.SITE_ORIGIN || 'https://hungerhacks.org').replace(/\/$/, '');
 const key = resolveIndexNowKey();
 
 const failures = [];
@@ -53,18 +53,18 @@ if (key) {
 }
 
 for (const [label, url] of [
-  ['HTTP squad', 'http://cheatssquad.net/'],
-  ['HTTPS www', 'https://www.cheatssquad.net/'],
+  ['HTTP hunger', 'http://hungerhacks.org/'],
+  ['HTTPS www', 'https://hungerhacks.org/'],
 ]) {
   try {
     const res = await headOrGet(url, 'HEAD');
     if (res.status >= 300 && res.status < 400) {
       const loc = res.headers.get('location') || '';
-      if (!loc.startsWith('https://cheatssquad.net')) {
-        failures.push(`${label}: redirect ${res.status} → ${loc} (expected https://cheatssquad.net/)`);
+      if (!loc.startsWith('https://hungerhacks.org')) {
+        failures.push(`${label}: redirect ${res.status} → ${loc} (expected https://hungerhacks.org/)`);
       }
     } else if (label === 'HTTPS www' && res.status === 200) {
-      failures.push(`${label}: expected 301 to squad, got 200`);
+      failures.push(`${label}: expected 301 to hunger, got 200`);
     }
   } catch (err) {
     failures.push(`${label}: ${err instanceof Error ? err.message : err}`);

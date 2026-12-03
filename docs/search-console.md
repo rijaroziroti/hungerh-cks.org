@@ -1,4 +1,4 @@
-# Search Console workflow (cheatssquad.net)
+# Search Console workflow (hungerhacks.org)
 
 First-time setup (env, HTML tag verify, sitemap): [`SITEMAP-AND-VERIFICATION.md`](SITEMAP-AND-VERIFICATION.md).
 
@@ -6,8 +6,8 @@ Use this checklist after each content or SEO deploy.
 
 ## Property & sitemap
 
-1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `cheatssquad.net` if it is not already there.
-2. Under **Sitemaps**, submit: `https://cheatssquad.net/sitemap-index.xml`
+1. Open [Google Search Console](https://search.google.com/search-console) and add the **domain** property for `hungerhacks.org` if it is not already there.
+2. Under **Sitemaps**, submit: `https://hungerhacks.org/sitemap-index.xml`
 3. Confirm the sitemap reports success (no “couldn’t fetch” errors).
 
 ## After deploy
@@ -20,9 +20,9 @@ Use this checklist after each content or SEO deploy.
 
 | Intent | Primary URL |
 |--------|-------------|
-| Squad hacks, Squad hacks | `/` |
-| Pro aimbot tier | `/products/squad-hacks/pro/` |
-| hwid, skin changer | `/products/squad-hacks/utilities/` |
+| Hunger hacks, Hunger hacks | `/` |
+| Pro aimbot tier | `/products/hunger-hacks/pro/` |
+| hwid, skin changer | `/products/hunger-hacks/utilities/` |
 | setup / patch day | `/blog/` |
 | FAQ | `/faq/` |
 

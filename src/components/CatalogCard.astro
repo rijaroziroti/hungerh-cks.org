@@ -36,7 +36,7 @@ interface Props {
 
 function defaultOpenLabel(title: string): string {
   const short = title
-    .replace(/^squad\s+/i, '')
+    .replace(/^hunger\s+/i, '')
     .replace(/\s*[—–-]\s*.+$/, '')
     .trim();
   return short ? `Open ${short} →` : 'Open product page →';

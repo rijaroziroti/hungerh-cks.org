@@ -10,7 +10,7 @@ export const SITE_ORIGIN = String(import.meta.env.SITE || `https://${t.site.doma
 );
 
 export const DEFAULT_OG_IMAGE = PRIMARY_HERO_IMAGE;
-/** Hero carousel uses 16:10 (`ImageSlider`); aligns OG cards with PRIMARY_HERO_IMAGE. */
+/** Hero carousel uses 16:9 (`ImageSlider`); aligns OG cards with PRIMARY_HERO_IMAGE. */
 export const DEFAULT_OG_IMAGE_WIDTH = 960;
 export const DEFAULT_OG_IMAGE_HEIGHT = 600;
 
@@ -27,7 +27,7 @@ export const GA_MEASUREMENT_ID =
   normalizeGaId(SITE_GA_MEASUREMENT_ID) ??
   undefined;
 
-/** @example @cheatssquad */
+/** @example @hungerhacks */
 export const TWITTER_SITE = import.meta.env.PUBLIC_TWITTER_SITE as string | undefined;
 
 export const TWITTER_CREATOR = import.meta.env.PUBLIC_TWITTER_CREATOR as string | undefined;

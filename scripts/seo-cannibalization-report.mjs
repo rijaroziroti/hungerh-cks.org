@@ -20,7 +20,7 @@ function tokens(title) {
       .toLowerCase()
       .replace(/[^a-z0-9\s]/g, ' ')
       .split(/\s+/)
-      .filter((w) => w.length > 3 && !['squad', 'forum', 'guide', '2026'].includes(w)),
+      .filter((w) => w.length > 3 && !['hunger', 'forum', 'guide', '2026'].includes(w)),
   );
 }
 

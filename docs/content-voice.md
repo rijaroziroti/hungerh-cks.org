@@ -4,7 +4,7 @@ This file mirrors `.cursor/rules/content-voice.mdc` for humans editing copy outs
 
 - Limit em-dashes; prefer commas, periods, colons, parentheses.
 - Natural tone; avoid polished-AI intros and outros.
-- Squad accuracy (Squad, Easy Anti-Cheat (EAC), modes, roles and kits).
+- Hunger accuracy (Hunger, Easy Anti-Cheat (EAC), modes, roles and kits).
 - No invented stats or guarantees of permanent undetected status.
 - Original explanations; keywords in context.
 

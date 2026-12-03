@@ -64,7 +64,7 @@ export interface ProductPage {
 
 /** Guides paired with each product detail page */
 export const productRelatedBlogSlugs: Record<string, string[]> = {
-  lite: ['squad-esp-explained', 'squad-loot-esp', 'esp', 'lite-vs-pro', 'fov', 'security-patch'],
+  lite: ['hunger-esp-explained', 'hunger-loot-esp', 'esp', 'lite-vs-pro', 'fov', 'security-patch'],
   pro: [
     'script-limits',
     'script',
@@ -91,13 +91,13 @@ export const productRelatedBlogSlugs: Record<string, string[]> = {
   'cloud-dma': ['external', 'features', 'buy-guide'],
 };
 
-const productBase = '/products/squad-hacks/';
+const productBase = '/products/hunger-hacks/';
 
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '01',
     title: 'Review current status',
-    desc: 'Check the live status banner on cheatssquad.net and the status channel before purchase—especially after a Squad patch day update or a Security patch.',
+    desc: 'Check the live status banner on hungerhacks.org and the status channel before purchase—especially after a Hunger patch day update or a Security patch.',
   },
   {
     num: '02',
@@ -112,7 +112,7 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: '04',
     title: 'Follow guided setup',
-    desc: 'Use only the buyer portal, patch loader, and setup guide. Test in Jensen’s Range or a Jensen’s Range, load presets, then join combined arms, public servers.',
+    desc: 'Use only the buyer portal, patch loader, and setup guide. Test in Hunger practice range or a Hunger practice range, load presets, then join live matches, public servers.',
   },
 ];
 
@@ -124,17 +124,17 @@ function acquisitionFor(productName: string): ProductAcquisition {
 }
 
 const sharedGoodToKnow =
-  'Squad and Easy Anti-Cheat (Easy Anti-Cheat (EAC)) receive frequent updates, especially on monthly major patch and patch days. Confirm module availability on the live status panel at cheatssquad.net before you purchase or launch. Overlay behavior may differ between Invasion, public servers and Custom matches after patches.';
+  'Hunger and Easy Anti-Cheat (Easy Anti-Cheat (EAC)) receive frequent updates, especially on monthly major patch and patch days. Confirm module availability on the live status panel at hungerhacks.org before you purchase or launch. Overlay behavior may differ between objective playlists, public servers and Custom matches after patches.';
 
 const sharedLimitations =
-  'Third-party software in Squad can violate Squad Terms of Service and lead to anti-cheat bans, account restrictions or account action. You use this software at your own risk. Compatibility and availability can change after game, Easy Anti-Cheat (EAC), or Windows updates without notice.';
+  'Third-party software in Hunger can violate Hunger Terms of Service and lead to anti-cheat bans, account restrictions or account action. You use this software at your own risk. Compatibility and availability can change after game, Easy Anti-Cheat (EAC), or Windows updates without notice.';
 
-const squadSystemRequirements: SystemRequirement[] = [
+const hungerSystemRequirements: SystemRequirement[] = [
   { icon: 'reqWindows', text: 'Supported 64-bit edition of Windows 10 or Windows 11.' },
-  { icon: 'reqSteam', text: 'Current Squad install (Steam) with latest patches applied.' },
+  { icon: 'reqSteam', text: 'Current Hunger install (Steam) with latest patches applied.' },
   { icon: 'reqSettings', text: 'Administrator access for loader installation and patch updates.' },
   { icon: 'reqWifi', text: 'Stable internet connection for portal access and patch delivery.' },
-  { icon: 'reqCpu', text: 'A system that meets Squad published hardware requirements.' },
+  { icon: 'reqCpu', text: 'A system that meets Hunger published hardware requirements.' },
 ];
 
 function toProductSlide(slide: GallerySlideConfig): ProductSlide {
@@ -154,14 +154,14 @@ function slidesForProduct(slug: string): ProductSlide[] {
 
 function slugFromHref(href: string): string {
   const segment = href.replace(productBase, '').replace(/^\//, '').replace(/\/$/, '');
-  return segment || 'squad-hacks';
+  return segment || 'hunger-hacks';
 }
 
 const tierAbout: Record<string, ProductPage['about']> = {
   lite: [
     {
       type: 'p',
-      text: 'Squad Lite is built for players who want information first. Knowing enemy positions, objective timers, and pickups before you commit beats guessing in fog. Lite keeps aim manual while ESP and radar do the reading.',
+      text: 'Hunger Lite is built for players who want information first. Knowing enemy positions, objective timers, and pickups before you commit beats guessing in fog. Lite keeps aim manual while ESP and radar do the reading.',
     },
     { type: 'h2', text: 'Low-profile by design' },
     {
@@ -172,7 +172,7 @@ const tierAbout: Record<string, ProductPage['about']> = {
   pro: [
     {
       type: 'p',
-      text: 'Squad Pro fits players who fight often. Script, movement assist, and timing profiles help you win trades when you tune smoothing and FOV from portal presets instead of max sliders.',
+      text: 'Hunger Pro fits players who fight often. Script, movement assist, and timing profiles help you win trades when you tune smoothing and FOV from portal presets instead of max sliders.',
     },
     { type: 'h2', text: 'Combat tools + awareness combined' },
     {
@@ -187,7 +187,7 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Included modules' },
     {
       type: 'p',
-      text: 'Player ESP with distance and name tags, spawn timer callouts, kill feed alerts, radar, FOV changer, and stream-safe overlay hiding. Config presets for Invasion, public servers and Jensen’s Ranges ship in the portal—load before you queue.',
+      text: 'Player ESP with distance and name tags, spawn timer callouts, kill feed alerts, radar, FOV changer, and stream-safe overlay hiding. Config presets for objective playlists, public servers and Hunger practice ranges ship in the portal—load before you queue.',
     },
     { type: 'h2', text: 'Upgrade path' },
     {
@@ -199,12 +199,12 @@ const tierBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'Combat tools and automation' },
     {
       type: 'p',
-      text: 'Script, speed control, Smart Aim with path lead prediction, target selector and player profiles for rifleman, medic, and marksman role profiles. Smoothing and FOV limits keep aim natural on live combined arms matches. Start with portal presets, not max sliders.',
+      text: 'Script, speed control, Smart Aim with path lead prediction, target selector and player profiles for rifleman, medic, and marksman role profiles. Smoothing and FOV limits keep aim natural on live live matches matches. Start with portal presets, not max sliders.',
     },
     { type: 'h2', text: 'Recommended pairing' },
     {
       type: 'p',
-      text: 'Pro is the most popular tier at cheatssquad.net for players who queue public often. Read the script guide on the blog before your first live session.',
+      text: 'Pro is the most popular tier at hungerhacks.org for players who queue public often. Read the script guide on the blog before your first live session.',
     },
   ],
 };
@@ -214,7 +214,7 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'When you need it' },
     {
       type: 'p',
-      text: 'Use when fresh Squad accounts fail instantly on one PC but work elsewhere—classic hardware ban enforcement after a anti-cheat action. Do not use for account-only bans; see [UGC](/products/squad-hacks/ugc/) instead.',
+      text: 'Use when fresh Hunger accounts fail instantly on one PC but work elsewhere—classic hardware ban enforcement after a anti-cheat action. Do not use for account-only bans; see [UGC](/products/hunger-hacks/ugc/) instead.',
     },
     { type: 'h2', text: 'Full workflow' },
     {
@@ -226,12 +226,12 @@ const utilityBodies: Record<string, ProductPage['body']> = {
     { type: 'h2', text: 'What UGC covers' },
     {
       type: 'p',
-      text: 'UGC (Unban & Governance Control) is an appeal workspace for Squad account restrictions, anti-cheat flags, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard—not a guaranteed unban service.',
+      text: 'UGC (Unban & Governance Control) is an appeal workspace for Hunger account restrictions, anti-cheat flags, trade holds and security flags. Build custom workflows, automate dispute steps and track case status from one dashboard—not a guaranteed unban service.',
     },
     { type: 'h2', text: 'Realistic expectations' },
     {
       type: 'p',
-      text: 'Some anti-cheat bans cannot be reversed. UGC organizes evidence and follow-ups for Squad and EAC appeal review. Pair with [HWID Spoofer](/products/squad-hacks/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.',
+      text: 'Some anti-cheat bans cannot be reversed. UGC organizes evidence and follow-ups for Hunger and EAC appeal review. Pair with [HWID Spoofer](/products/hunger-hacks/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.',
     },
   ],
   'unlock-all': [
@@ -267,9 +267,13 @@ const productContent: Record<
     images: slidesForProduct('lite'),
     goodToKnow: sharedGoodToKnow,
     limitations: sharedLimitations,
-    systemRequirements: squadSystemRequirements,
+    systemRequirements: hungerSystemRequirements,
     fullFeatures: [
       'Player ESP & skeleton boxes',
+      'Mob, zombie & infected ESP',
+      'Chest, ammo & armor crate ESP',
+      'Loot filter & extraction markers',
+      'Quest & trap highlights',
       'Recall & missing-enemy callouts',
       'Objective & kill feed markers',
       'Item & weapon labels',
@@ -279,15 +283,15 @@ const productContent: Record<
       'Team color filter',
       'Epic objective & loot-spawn alerts',
       'FOV changer',
-      'Invasion / public servers preset config',
+      'objective playlists / public servers preset config',
       'Public server / custom layer preset config',
       'Cloud config backup',
       'Patch auto-updater',
     ],
     overview: {
-      title: 'Built around a clear Squad awareness workflow',
+      title: 'Built around a clear Hunger awareness workflow',
       paragraphs: [
-        'Squad ESP focuses on player ESP, spawn timers, objective markers, radar and FOV changer—everything you need to track threats and map control without aim automation. Modules are grouped in the portal so you can tune distance, colors, and stream-proof mode before you queue into a match.',
+        'Hunger ESP focuses on player and PvE callouts—mobs, zombies, infected bots—plus chest, armor crate, and loot-rarity filters, extraction and quest markers, radar, and FOV changer without aim automation. Tune distance, colors, and stream-proof mode in the portal before raids or public queues.',
         'Lite skips script modules entirely. Your inputs stay yours while ESP and radar keep you informed on spawn timers and enemy positions. Stream-proof mode hides overlays on many capture setups—test OBS before you go live.',
       ],
     },
@@ -295,11 +299,14 @@ const productContent: Record<
   pro: {
     images: slidesForProduct('pro'),
     goodToKnow: sharedGoodToKnow,
-    limitations: sharedLimitations,
-    systemRequirements: squadSystemRequirements,
+    limitations:
+      'Pro does not include infinite ammo, fullbright, or instant-hit rage presets competitors advertise. Focus is humanized aim, prediction, triggerbot, and recoil help on top of Lite ESP.',
+    systemRequirements: hungerSystemRequirements,
     fullFeatures: [
       'All ESP & radar modules',
       'Script with smoothing',
+      'Humanized aimbot & prediction aim',
+      'Triggerbot & bullet-drop tuning',
       'Combo control',
       'Smart Aim & path lead prediction',
       'Target selector',
@@ -309,15 +316,15 @@ const productContent: Record<
       'Smoothing & delay tuning',
       'Silent-safe default presets',
       'Ultimate & ability alerts',
-      'Jensen’s Range profile',
+      'Hunger practice range profile',
       'Cloud config backup',
       'Patch auto-updater',
       'Support operator support',
     ],
     overview: {
-      title: 'Built around a clear Squad combat workflow',
+      title: 'Built around a clear Hunger combat workflow',
       paragraphs: [
-        'Squad Pro adds script, movement assist, and loadout profiles on top of every Lite module. Smoothing, FOV limits, and hotkeys live in one combat tab. Start with portal presets before public servers, not max sliders.',
+        'Hunger Pro adds humanized aimbot, prediction aim, triggerbot, movement assist, and loadout profiles on top of every Lite module—including mob ESP and chest markers. Smoothing, FOV limits, and streamproof menu toggles live in one combat tab.',
         'Pro is the default pick for busy session weeks and custom lobbies. Target selector and timing helpers keep fights efficient while defaults still look human on killcam review.',
       ],
     },
@@ -325,13 +332,13 @@ const productContent: Record<
   'hwid-spoofer': {
     images: slidesForProduct('hwid-spoofer'),
     goodToKnow:
-      'Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Squad.',
+      'Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Hunger.',
     limitations:
       'Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.',
     systemRequirements: [
       { icon: 'reqWindows', text: 'Windows 10 or 11 64-bit with administrator access.' },
       { icon: 'reqRestorePoint', text: 'Ability to create a system restore point before running.' },
-      { icon: 'reqShieldGuide', text: 'Follow the portal setup guide before launching Squad after spoofing.' },
+      { icon: 'reqShieldGuide', text: 'Follow the portal setup guide before launching Hunger after spoofing.' },
       { icon: 'reqWifi', text: 'Stable connection for portal verification tools.' },
     ],
     fullFeatures: [
@@ -349,8 +356,8 @@ const productContent: Record<
     overview: {
       title: 'Built around a clear hardware recovery workflow',
       paragraphs: [
-        'This Squad HWID spoofer helps players recover when anti-cheat flags PC hardware but the Squad account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
-        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from cheatssquad.net before joining a server.',
+        'This Hunger HWID spoofer helps players recover when anti-cheat flags PC hardware but the Hunger account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.',
+        'Use this path when fresh accounts fail instantly on one machine but work elsewhere—not for account-only bans. After spoofing, load a conservative cheat profile from hungerhacks.org before joining a server.',
       ],
     },
   },
@@ -361,7 +368,7 @@ const productContent: Record<
     limitations:
       'UGC does not guarantee account restoration. Results vary by case type. Permanent anti-cheat bans may require a new account path instead of appeal.',
     systemRequirements: [
-      { icon: 'reqMailOrder', text: 'Order email used at checkout on cheatssquad.net.' },
+      { icon: 'reqMailOrder', text: 'Order email used at checkout on hungerhacks.org.' },
       { icon: 'reqShieldAccount', text: 'Account details and ban or restriction notification if available.' },
       { icon: 'reqWifiPortal', text: 'Internet access for live support and case dashboard.' },
     ],
@@ -379,7 +386,7 @@ const productContent: Record<
     overview: {
       title: 'Built around account recovery and appeal workflows',
       paragraphs: [
-        'UGC (Unban & Governance Control) is our Squad account recovery workspace—structured appeal workflows for platform holds, anti-cheat actions and server restrictions, not instant unban guarantees.',
+        'UGC (Unban & Governance Control) is our Hunger account recovery workspace—structured appeal workflows for platform holds, anti-cheat actions and server restrictions, not instant unban guarantees.',
         'Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Support when you need hands-on help.',
       ],
     },
@@ -390,7 +397,7 @@ const productContent: Record<
       'Unlock All previews skins locally on your client. Other players on the server see your real inventory—not preview skins.',
     limitations:
       'Local preview only—does not modify in-game avatar or store state. Other players cannot see previewed skins, emotes or cosmetic overlays.',
-    systemRequirements: squadSystemRequirements,
+    systemRequirements: hungerSystemRequirements,
     fullFeatures: [
       'Cosmetic skin swap',
       'Clothing & armor skin preview',
@@ -405,7 +412,7 @@ const productContent: Record<
     overview: {
       title: 'Built around a local cosmetic preview workflow',
       paragraphs: [
-        'This Loadout preview / Unlock All utility lets you browse weapon, chromas and weapon skins locally in Squad—searchable catalog, favorites, and loadout export without modifying live Squad inventory.',
+        'This Loadout preview / Unlock All utility lets you browse weapon, chromas and weapon skins locally in Hunger—searchable catalog, favorites, and loadout export without modifying live Hunger inventory.',
         'Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without combat modules.',
       ],
     },
@@ -436,8 +443,8 @@ const productContent: Record<
     overview: {
       title: 'Built around remote DMA onboarding',
       paragraphs: [
-        'Cloud DMA provides a remote hardware path with guided setup in the portal—compatibility scan, status checks and support help when something blocks provisioning.',
-        'It is an add-on for buyers who need DMA-style access, not a bundle with combat access. Pair with combat packages only if you also need ESP or aim modules from those product pages.',
+        'Cloud DMA is our Hunger DMA path: DMA card provisioning, compatibility scans, and optional second-PC radar wiring—not a browser web-radar tab. Portal onboarding covers status checks and support when provisioning stalls.',
+        'Choose DMA when you need hardware isolation from the game PC. Lite and Pro stay on the external loader with on-screen ESP. Pair tiers only if you also want zombie or chest overlays from those product pages.',
       ],
     },
   },
@@ -448,8 +455,8 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayNameByPackage: Record<string, string> = {
-      Lite: 'Squad Lite',
-      Pro: 'Squad Pro',
+      Lite: 'Hunger Lite',
+      Pro: 'Hunger Pro',
     };
     const displayName = displayNameByPackage[cheat.name] ?? cheat.name;
     return {
@@ -538,5 +545,5 @@ export const productHub = {
   subtitle: t.products.subtitle,
   description:
     'Products hub for PC—compare combat access and utility options plus HWID Spoofer, UGC and Unlock All utilities with secure checkout.',
-  buyUrl: checkoutPath('squad'),
+  buyUrl: checkoutPath('hunger'),
 };

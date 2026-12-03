@@ -99,6 +99,8 @@ export interface Translations {
   nav: NavLink[];
   hero: {
     status: string;
+    statusPill: string;
+    statusPillHref: string;
     eyebrow: string;
     title: string;
     subtitle: string;
@@ -113,6 +115,7 @@ export interface Translations {
     eyebrow: string;
     title: string;
     subtitle: string;
+    footerLinks: { href: string; label: string; primary?: boolean }[];
     items: FeatureItem[];
   };
   whyUs: {
@@ -227,6 +230,14 @@ export interface Translations {
         steps: string[];
       }[];
     };
+    trustSection: {
+      title: string;
+      cards: { icon: string; kicker: string; title: string; desc: string }[];
+    };
+    checkoutCallout: {
+      body: string;
+      note: string;
+    };
   };
   faq: {
     eyebrow: string;
@@ -236,13 +247,16 @@ export interface Translations {
   };
   footer: {
     tagline: string;
-    explore: string;
-    exploreLinks: NavLink[];
+    exploreTitle: string;
+    exploreLinksLeft: NavLink[];
+    exploreLinksRight: NavLink[];
+    checkoutCta: string;
+    shop: string;
+    shopLinks: NavLink[];
     support: string;
+    supportLinks: NavLink[];
     legal: string;
-    privacy: string;
-    terms: string;
-    about: string;
+    legalLinks: NavLink[];
   };
   legalPages: {
     about: {

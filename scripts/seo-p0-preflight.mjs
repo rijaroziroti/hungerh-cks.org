@@ -12,7 +12,7 @@ loadDotEnv();
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DOC = 'docs/SITEMAP-AND-VERIFICATION.md';
-const SITEMAP = 'https://cheatssquad.net/sitemap-index.xml';
+const SITEMAP = 'https://hungerhacks.org/sitemap-index.xml';
 
 const google = process.env.PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 const bing = process.env.PUBLIC_BING_SITE_VERIFICATION?.trim();
@@ -24,7 +24,7 @@ if (!google) missing.push('PUBLIC_GOOGLE_SITE_VERIFICATION (GSC HTML tag content
 if (!bing) missing.push('PUBLIC_BING_SITE_VERIFICATION (Bing msvalidate.01 content)');
 if (!gaOk) missing.push('PUBLIC_GA_MEASUREMENT_ID (GA4 G-XXXXXXXXXX)');
 
-console.log('SEO P0 preflight — cheatssquad.net\n');
+console.log('SEO P0 preflight — hungerhacks.org\n');
 
 if (missing.length) {
   console.log('Blockers — set in Cloudflare Build env and/or config/seo.local.env (see config/seo.local.env.example):');

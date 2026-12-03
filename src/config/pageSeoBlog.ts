@@ -3,147 +3,141 @@ import type { PageSeoEntry } from './pageSeoTypes';
 /** Per-article SEO. Titles ~50–60 chars; descriptions ≤150 chars. */
 export const BLOG_PAGE_SEO: Record<string, PageSeoEntry> = {
   '/blog/cheat-codes/': {
-    title: 'Squad Cheat Codes vs Loader | Live invasion',
+    title: 'Hunger Cheat Codes vs Loader | PC',
     description:
-      'Squad console codes only work in private lobbies. See what runs in live combined arms and when an external ESP loader is the right buy.',
-    h1: 'Squad Cheat Codes vs Hacks — Live Public Servers',
+      'Private-lobby admin tricks are not live-server ESP. Learn what runs in matchmaking and when the external loader is the right purchase.',
+    h1: 'Hunger Cheat Codes vs Real Hacks on Live Servers',
   },
   '/blog/console-tips/': {
-    title: 'Practice to Live Squad Hacks | ESP Guide',
+    title: 'Practice Range to Live Hunger Hacks',
     description:
-      'Move from Jensen’s Range to live Squad queues with ESP and aimbot. What changes on real servers and which hack tier fits your playstyle.',
-    h1: 'Squad ESP & Aimbot — Training Range to Live Servers',
+      'Training range drills do not carry straight into pub queues. See how ESP and aim settings change on live Hunger servers and which tier fits.',
+    h1: 'Hunger ESP & Aimbot: Practice Range vs Live Queues',
   },
   '/blog/use-codes/': {
-    title: 'Squad Loader Setup | Post-Checkout Guide',
+    title: 'Hunger Loader Setup After Checkout',
     description:
-      'Download portal loader, import presets, test in Jensen’s Range, then queue a public server. Step-by-step Squad hack setup after checkout.',
-    h1: 'Squad Hack Loader Setup — After Checkout Guide',
-  },
-  '/blog/features/': {
-    title: 'Squad Hack Features List | Lite & Pro',
-    description:
-      'ESP, aimbot, radar, spawn timers & utilities mapped to Squad Lite, Pro and standalone tools. Know what each checkout tier unlocks.',
-    h1: 'Squad Cheats Features — ESP, Aimbot & Radar List',
+      'Portal login, loader download, conservative presets, and a short practice-range test before your first live Hunger queue. Step-by-step for new buyers.',
+    h1: 'Hunger Loader Setup After You Buy Hacks',
   },
   '/blog/console-cmds/': {
-    title: 'Squad Debug Commands vs Live Cheats',
+    title: 'Hunger Debug vs Live Match Cheats',
     description:
-      'Jensen’s Range tweaks are not public server wallhacks. Compare scope, ban risk and loader checkout paths for Squad on PC.',
-    h1: 'Squad Admin Commands vs Wallhack on Live Servers',
+      'Host-only commands stay in private lobbies. Compare scope, EAC exposure, and loader checkout paths when you want wallhack on public servers.',
+    h1: 'Hunger Admin Commands vs Wallhack on Public Servers',
   },
   '/blog/lite-vs-pro/': {
-    title: 'Squad Lite vs Pro | Which Hack to Buy',
+    title: 'Hunger Lite vs Pro | Which to Buy',
     description:
-      'Lite = ESP and radar. Pro adds aimbot, triggerbot & recoil macros. Side-by-side Squad modules and honest queue fit before checkout.',
-    h1: 'Squad Lite vs Pro Hacks — Which Tier to Buy',
+      'ESP-only Lite or full Pro with aimbot and recoil tools? Honest module split, queue fit, and status checks before you pick a combat tier.',
+    h1: 'Hunger Lite vs Pro Hacks: Which Tier to Buy?',
   },
   '/blog/script/': {
-    title: 'Squad Soft Aim & Triggerbot | Pro Guide',
+    title: 'Hunger Soft Aim & Triggerbot Settings',
     description:
-      'Soft aim settings on public servers: smoothing, FOV, triggerbot, recoil macros vs “no recoil” hype on Pro.',
-    h1: 'Squad Aimbot & Triggerbot Settings — Soft Aim Guide',
+      'Smoothing, FOV circles, triggerbot, and recoil macros on Pro. Tuning tips for natural-looking aim on Hunger public servers without maxed sliders.',
+    h1: 'Hunger Aimbot Settings: Soft Aim & Triggerbot',
   },
   '/blog/esp/': {
-    title: 'Squad Map Hack ESP | Box, Shield & Radar',
+    title: 'Hunger Map Hack ESP | Boxes & Radar',
     description:
-      'Map hack ESP: player boxes, skeleton lines, health & health bars, weapon loot, 2D radar. Lite setup on public servers PC.',
-    h1: 'Squad Map Hack — Minimap ESP, Box & Radar Hack',
+      'Player boxes, skeleton lines, health reads, weapon loot, and 2D radar on Lite. How map-style ESP is configured before your first live match.',
+    h1: 'Hunger Map Hack ESP: Wallhack, Boxes & Radar',
   },
   '/blog/fov/': {
-    title: 'Squad FOV Hack | Wider View + ESP',
+    title: 'Hunger FOV Helper | Use With ESP',
     description:
-      'FOV helper ships on Lite and stays on Pro. Pair with Squad ESP for open fights—avoid extreme values that look unnatural.',
-    h1: 'Squad FOV Hack — Wider View With ESP',
+      'FOV widening ships on Lite and stays on Pro. Pair it with player ESP, but keep values believable so clips and reports stay lower.',
+    h1: 'Hunger FOV Hack: Wider View With Player ESP',
   },
   '/blog/skins/': {
-    title: 'Squad Loadout preview Guide | Unlock All',
+    title: 'Hunger Loadout Preview | Skin Utility',
     description:
-      'Local weapon skin & emote previews on your client. Others see real inventory. Cosmetic utility checkout apart from Pro combat.',
-    h1: 'Squad Skin Changer — Camouflage & Unlock All Guide',
+      'Local weapon and emote previews on your client. Others still see real kits. Cosmetic-only checkout, separate from combat tiers.',
+    h1: 'Hunger Skin Changer & Loadout Preview Guide',
   },
   '/blog/security-patch/': {
-    title: 'Squad Patch Day | Javelin & EAC Status',
+    title: 'Hunger Patch Day | Loader & EAC',
     description:
-      'After Squad, EAC or Javelin updates: status, new loader, undetected claims vs reality. Patch-day cheat checklist.',
-    h1: 'Squad Cheat Patch Day — EAC & Game Update Status',
+      'After a Hunger or EAC update: read status, grab the new build, test in practice range, then queue. Why “undetected” ads are not proof.',
+    h1: 'Hunger Cheat Patch Day: EAC & Loader Status',
   },
   '/blog/hwid/': {
-    title: 'Squad HWID Spoofer | After EAC Ban',
+    title: 'Hunger HWID Spoofer After EAC Ban',
     description:
-      'New account fails on one PC only? Hardware may be flagged. Spoof steps, restore points & when UGC beats another Squad spoofer buy.',
-    h1: 'Squad HWID Spoofer — After EAC Hardware Ban',
+      'Accounts that work elsewhere but fail on one PC may mean a hardware flag. Spoof workflow, restore points, and when UGC fits instead.',
+    h1: 'Hunger HWID Spoofer After an EAC Hardware Ban',
   },
   '/blog/buy-guide/': {
-    title: 'How to Buy Squad Hacks | 2026 Steps',
+    title: 'How to Buy Hunger Hacks in 2026',
     description:
-      'Pick Lite or Pro, pay on partner checkout, open buyer portal for loader & configs. Squad purchase tips and status checks included.',
-    h1: 'How to Buy Squad Hacks — Prices & Checkout (2026)',
+      'Pick Lite or Pro, complete partner checkout, open the portal, and verify status. Short buying path with links to modules and ban-risk notes.',
+    h1: 'How to Buy Hunger Hacks in 2026 (Prices & Checkout)',
   },
   '/blog/bones/': {
-    title: 'Squad Aimbot Settings | Bone Priority',
+    title: 'Hunger Aimbot Bone Priority Guide',
     description:
-      'Head vs chest aimbot priority and per-role profiles on Pro. Examples for aggressive and safe Squad public servers sessions on PC.',
-    h1: 'Squad Aimbot Settings — Bone Priority & Profiles',
+      'Head vs chest target priority and role profiles on Pro. Example presets for aggressive and low-profile Hunger public server sessions.',
+    h1: 'Hunger Aimbot Bone Priority & Role Profiles',
   },
   '/blog/security-error/': {
-    title: 'Squad EAC Failed to Initialize | Fix',
+    title: 'Hunger EAC Failed to Initialize',
     description:
-      'Easy Anti-Cheat startup errors are often broken installs—not instant bans. Repair steps before HWID or UGC on Squad.',
-    h1: 'Squad EAC Failed to Initialize — Ban or Install Fix?',
+      'Easy Anti-Cheat startup errors are often install or driver conflicts, not instant bans. Fix EAC first before you buy spoofer or UGC tools.',
+    h1: 'Hunger EAC Failed to Initialize: Ban or Install Fix?',
   },
   '/blog/external/': {
-    title: 'External vs Internal Squad Cheats',
+    title: 'External vs Internal Hunger Cheats',
     description:
-      'Why cheatssquad.net uses an external loader, how overlays attach, and how portal updates differ from injected Squad DLL cheats.',
-    h1: 'External vs Internal Squad Cheats — Loader Safety',
+      'Why hungerhacks.org ships an external loader, how overlays attach to Hunger, and how portal updates differ from risky injected DLLs.',
+    h1: 'External vs Internal Hunger Cheats (Loader Safety)',
   },
   '/blog/stream-proof/': {
-    title: 'Stream-Proof Squad ESP | OBS Test',
+    title: 'Stream-Proof Hunger ESP on Windows',
     description:
-      'Hide Squad ESP from OBS and Discord capture before you stream. Quick record-and-review workflow for Lite and Pro on Windows.',
-    h1: 'Stream-Proof Squad ESP — Hide Wallhack in OBS',
+      'OBS-safe Hunger overlays and streamproof menu toggles. Test Game Bar and Discord capture before you go live on Lite or Pro.',
+    h1: 'OBS-Safe Hunger: Streamproof Menu & Capture Tests',
   },
-  '/blog/squad-esp-explained/': {
-    title: 'Squad Player ESP | What You See',
+  '/blog/hunger-esp-explained/': {
+    title: 'Hunger Player ESP Explained',
     description:
-      'Boxes, distance, health & skeleton ESP on combined arms. Which Lite and Pro presets to load before your first Squad live queue.',
-    h1: 'Squad Player ESP — What Wallhack Shows in-Game',
+      'What boxes, distance, health, and skeleton lines show in live Hunger matches. Starter presets to load before your first ranked queue.',
+    h1: 'What Hunger Player ESP & Wallhack Show In-Game',
   },
-  '/blog/squad-loot-esp/': {
-    title: 'Squad Weapon & ammo crate ESP | Loot Guide',
+  '/blog/hunger-loot-esp/': {
+    title: 'Hunger Weapon & Loot ESP Filters',
     description:
-      'Weapon ESP, ammo crate loot reads, spawn timers & supply crates. Filters for invasion and public servers without HUD clutter.',
-    h1: 'Squad Weapon ESP — Loot, Ammo & Supply Filters',
+      'Weapon tags, ammo crates, spawn timers, and supply pings. Trim filters so public server HUD stays readable with player ESP on.',
+    h1: 'Hunger Loot ESP: Weapons, Ammo & Supply Filters',
   },
-  '/blog/squad-modes-guide/': {
-    title: 'Squad Playlists Guide | Invasion, Public, Training',
+  '/blog/hunger-modes-guide/': {
+    title: 'Hunger Playlists & Hack Modules',
     description:
-      'How Invasion, Public, Training and Jensen’s Range map to Squad hack modules. Public search terms vs cheatssquad.net product labels.',
-    h1: 'Squad Hack Modes — Invasion, Public & Training',
+      'How Training, public servers, and objective playlists line up with Lite and Pro modules. Maps common search phrases to product labels.',
+    h1: 'Hunger Hack Modes: Public, Training & Objective Play',
   },
   '/blog/ban-risk-official/': {
-    title: 'Squad Ban Risk & EAC | Public Server Expectations',
+    title: 'Hunger Ban Risk on Public Servers',
     description:
-      'Easy Anti-Cheat (EAC), player reports, and patch-day risk on Squad—what buyers should expect before public server (not undetected immunity).',
-    h1: 'Squad Cheat Ban Risk — Easy Anti-Cheat (EAC)',
+      'EAC, reports, and patch-day downtime on official Hunger matchmaking. What buyers should expect. No storefront can sell permanent immunity.',
+    h1: 'Hunger Cheat Ban Risk on Official Matchmaking',
   },
-  '/blog/compare-squad-hacks/': {
-    title: 'Best Squad Cheats 2026 | Compare',
+  '/blog/compare-hunger-hacks/': {
+    title: 'Best Hunger Cheats 2026 Compared',
     description:
-      'Best Squad cheats 2026: Lite vs Pro modules, real hack prices on the hub, status workflow & support before checkout.',
-    h1: 'Best Squad Cheats 2026 — Compare Hacks & Prices',
+      'Lite vs Pro, DMA vs external loader, and why browser web radar is not our stack. Buyer checklist before you buy Hunger cheats.',
+    h1: 'DMA vs External + Web Radar: Hunger Cheats Compared',
   },
   '/blog/script-limits/': {
-    title: 'Squad Aimbot Limits | FOV & Smoothing',
+    title: 'Hunger Aimbot Limits | FOV & Smoothing',
     description:
-      'FOV circles, smoothing caps & hotkeys on Pro aimbot. Why rage Squad settings burn accounts—and how to test in Jensen’s Range.',
-    h1: 'Squad Aimbot Limits — FOV, Smoothing & Ban Risk',
+      'Why oversized FOV and zero smoothing draw reports. Conservative Pro caps and practice-range tests before you copy profiles live.',
+    h1: 'Hunger Aimbot Limits: FOV, Smoothing & Ban Risk',
   },
-  '/blog/squad-hacks-features/': {
-    title: 'Squad Cheats List 2026 | Full Modules',
+  '/blog/hunger-hacks-features/': {
+    title: 'Hunger Cheats List 2026 | All Modules',
     description:
-      'Full Squad cheats list: Lite vs Pro ESP, aimbot, pricing tiers, status workflow & links to ban risk and loader setup on PC.',
-    h1: 'Squad Cheats List 2026 — Full Hack Modules',
+      'Zombie and mob ESP, chest and loot filters, humanized aim, streamproof menu toggles, and full Lite vs Pro lists for Hunger PC.',
+    h1: 'Hunger PvE ESP: Zombies, Mobs, Chests & Loot Filters',
   },
 };

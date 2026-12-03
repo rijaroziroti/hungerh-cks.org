@@ -55,7 +55,7 @@ const breadcrumbs = [
 const related = getRelatedBlogPosts(post.slug, 3);
 const checkoutNavLabel = getBlogCheckoutLabel(post.slug);
 const productsNavLabel =
-  post.slug === 'console-tips' ? 'Open live-server feature picker' : 'Browse Squad products';
+  post.slug === 'console-tips' ? 'Open live-server feature picker' : 'Browse Hunger products';
 const blogIndexNavLabel =
   post.slug === 'console-tips' ? 'More practice-to-live articles' : 'More checkout walkthrough articles';
 
@@ -71,9 +71,9 @@ function linkify(text: string): string {
       return `<a href="${outHref}"${rel}>${label}</a>`;
     })
     .replace(
-      /(https:\/\/(?:cheatssquad\.com|www\.cheatssquad\.com|cheatssquad\.net|www\.cheatssquad\.net)[^\s.,;)]*)/g,
+      /(https:\/\/(?:hungerhacks\.com|www\.hungerhacks\.com|hungerhacks\.net|www\.hungerhacks\.net)[^\s.,;)]*)/g,
       (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?(?:cheatssquad\.(?:com|net))/, '');
+      const path = url.replace(/^https:\/\/(?:www\.)?(?:hungerhacks\.(?:com|net))/, '');
       const normalized = normalizeInternalPath(path);
       const href = normalized.startsWith('http') ? normalized : `${SITE_ORIGIN}${normalized}`;
       return `<a href="${href}">${url}</a>`;
@@ -123,7 +123,7 @@ const articleJsonLd = [
               <figure class="blog-article__hero">
                 <ResponsiveImage
                   src={post.image}
-                  alt={`${post.title} — Squad hacks guide cover`}
+                  alt={`${post.title} — Hunger hacks guide cover`}
                   width={960}
                   height={540}
                   loading="eager"
@@ -132,7 +132,7 @@ const articleJsonLd = [
                   class="w-full object-cover"
                 />
                 <figcaption class="sr-only">
-                  Squad hacks guide cover for {post.title}. Shop combat access at cheatssquad.net.
+                  Hunger hacks guide cover for {post.title}. Shop combat access at hungerhacks.org.
                 </figcaption>
               </figure>
             ) : null
@@ -210,10 +210,10 @@ const articleJsonLd = [
           <nav class="blog-article__actions" aria-label="Continue reading">
             <Button
               as="a"
-              href={checkoutPath('squad')}
+              href={checkoutPath('hunger')}
               variant="primary"
               aria-label={t.ui.checkoutAria}
-              {...externalLinkProps(checkoutPath('squad'))}
+              {...externalLinkProps(checkoutPath('hunger'))}
             >
               {checkoutNavLabel}
               <Icon name="arrowRight" size={17} />

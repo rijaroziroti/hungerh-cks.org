@@ -6,17 +6,17 @@ export default {
     try {
       const url = new URL(request.url);
 
-      if (url.protocol === 'http:' && (url.hostname === 'cheatssquad.net' || url.hostname === 'www.cheatssquad.net')) {
+      if (url.protocol === 'http:' && (url.hostname === 'hungerhacks.org' || url.hostname === 'www.hungerhacks.org')) {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'cheatssquad.net';
+        target.hostname = 'hungerhacks.org';
         return Response.redirect(target.toString(), 301);
       }
 
-      if (url.hostname === 'www.cheatssquad.net') {
+      if (url.hostname === 'www.hungerhacks.org') {
         const target = new URL(request.url);
         target.protocol = 'https:';
-        target.hostname = 'cheatssquad.net';
+        target.hostname = 'hungerhacks.org';
         return Response.redirect(target.toString(), 301);
       }
 

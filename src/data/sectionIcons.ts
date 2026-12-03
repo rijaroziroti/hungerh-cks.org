@@ -1,9 +1,11 @@
 import type { IconName } from '../components/icons/types';
 
 export const featureIcons: Record<string, IconName> = {
+  'Soft aim & combat assist': 'featureScript',
   'Script / movement assist': 'featureScript',
   'Player ESP': 'featureEsp',
-  'FOB timer & supply ESP': 'featureRadar',
+  'Objective & loot markers': 'featureRadar',
+  'objective timer & supply ESP': 'featureRadar',
   'Recoil control macros / Timing precision': 'stepCrosshair',
   'Utility Suite': 'featureUtilitySuite',
   'Ammo cache assist': 'compareAutoFarm',

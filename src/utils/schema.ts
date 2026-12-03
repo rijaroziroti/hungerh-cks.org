@@ -26,17 +26,17 @@ export function websiteSchema() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE_ORIGIN}/#website`,
-    name: 'Squad Hacks',
+    name: 'Hunger Hacks',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'Squad hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at cheatssquad.net.',
+      'Hunger hacks for PC: ESP, radar, Lite and Pro loaders, status updates, and setup guides at hungerhacks.org.',
     publisher: { '@id': `${SITE_ORIGIN}/#organization` },
   };
 }
 
 const ORGANIZATION_KNOWS_ABOUT = [
-  'Squad',
+  'Hunger',
   'Easy Anti-Cheat',
   'ESP overlays',
   'Game cheats',
@@ -50,8 +50,8 @@ export function organizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${SITE_ORIGIN}/#organization`,
-    name: 'Squad Hacks',
-    alternateName: ['cheatssquad.net', 'Squad Cheats'],
+    name: 'Hunger Hacks',
+    alternateName: ['hungerhacks.org', 'Hunger Cheats'],
     url: `${SITE_ORIGIN}/`,
     logo: {
       '@type': 'ImageObject',
@@ -83,7 +83,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Squad Hacks',
+      name: 'Hunger Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -102,7 +102,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     isPartOf: {
       '@type': 'WebSite',
       '@id': `${SITE_ORIGIN}/#website`,
-      name: 'Squad Hacks',
+      name: 'Hunger Hacks',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -143,8 +143,19 @@ export function discussionForumPostingSchema(input: {
   author: string;
   comments: number;
   datePublished: string;
+  /** Long-form guide this Q&A supports (reduces duplicate-content signals). */
+  sourceGuideUrl?: string;
 }) {
   const pageUrl = canonicalUrl(input.url);
+  const about = input.sourceGuideUrl
+    ? {
+        about: {
+          '@type': 'Article',
+          '@id': `${canonicalUrl(input.sourceGuideUrl)}#article`,
+          url: canonicalUrl(input.sourceGuideUrl),
+        },
+      }
+    : {};
   return {
     '@context': 'https://schema.org',
     '@type': 'DiscussionForumPosting',
@@ -159,24 +170,20 @@ export function discussionForumPostingSchema(input: {
     isPartOf: {
       '@type': 'CollectionPage',
       '@id': `${canonicalUrl('/forum/')}#webpage`,
-      name: 'Squad Hacks Forum — Discussions & Tips',
+      name: 'Hunger Hacks Forum — Discussions & Tips',
       url: canonicalUrl('/forum/'),
     },
+    ...about,
   };
-}
-
-function offerUrl(path: string): string {
-  if (path.startsWith('http://') || path.startsWith('https://')) return path;
-  return canonicalUrl(path);
 }
 
 const productOfferSeller = {
   '@type': 'Organization' as const,
-  name: 'Squad Hacks',
+  name: 'Hunger Hacks',
 };
 
-function productOffersBlock(productSlug: string, checkoutUrl: string) {
-  const resolvedUrl = offerUrl(checkoutUrl);
+function productOffersBlock(productSlug: string, productPageUrl: string) {
+  const resolvedUrl = canonicalUrl(productPageUrl);
   const { low, high, count } = productPlanPriceRange(productSlug);
   const common = {
     url: resolvedUrl,
@@ -220,10 +227,10 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'Squad Hacks',
+      name: 'Hunger Hacks',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
-    offers: productOffersBlock(input.productSlug, input.offerUrl),
+    offers: productOffersBlock(input.productSlug, input.url),
   };
 }
 
@@ -270,12 +277,12 @@ export function articleSchema(input: {
     author: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Squad Hacks',
+      name: 'Hunger Hacks',
     },
     publisher: {
       '@type': 'Organization',
       '@id': `${SITE_ORIGIN}/#organization`,
-      name: 'Squad Hacks',
+      name: 'Hunger Hacks',
       logo: {
         '@type': 'ImageObject',
         url: absoluteAssetUrl(SITE_LOGO),
@@ -284,7 +291,7 @@ export function articleSchema(input: {
     isPartOf: {
       '@type': 'Blog',
       '@id': `${canonicalUrl('/blog/')}#blog`,
-      name: 'Squad Cheat Guides',
+      name: 'Hunger Cheat Guides',
       url: canonicalUrl('/blog/'),
     },
     mainEntityOfPage: {
@@ -301,9 +308,9 @@ export function useCodesHowToSchema() {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     '@id': `${pageUrl}#howto`,
-    name: 'Set up Squad hacks after checkout',
+    name: 'Set up Hunger hacks after checkout',
     description:
-      'Complete checkout, open the buyer portal, download the loader, test in Jensen’s Range, confirm live status, then queue public.',
+      'Complete checkout, open the buyer portal, download the loader, test in Hunger practice range, confirm live status, then queue public.',
     url: pageUrl,
     inLanguage: 'en-US',
     step: [
@@ -328,14 +335,14 @@ export function useCodesHowToSchema() {
       {
         '@type': 'HowToStep',
         position: 4,
-        name: 'Test in Jensen’s Range',
-        text: 'Load a conservative preset, confirm ESP or script modules in Jensen’s Range, and adjust hotkeys before public matchmaking.',
+        name: 'Test in Hunger practice range',
+        text: 'Load a conservative preset, confirm ESP or script modules in Hunger practice range, and adjust hotkeys before public matchmaking.',
       },
       {
         '@type': 'HowToStep',
         position: 5,
         name: 'Check live status',
-        text: 'Confirm the status banner on cheatssquad.net is online for your tier before launching into invasion or public servers.',
+        text: 'Confirm the status banner on hungerhacks.org is online for your tier before launching into invasion or public servers.',
       },
       {
         '@type': 'HowToStep',

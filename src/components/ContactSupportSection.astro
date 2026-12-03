@@ -14,7 +14,6 @@ import {
 import { externalLinkProps } from '../utils/externalLink';
 import PageHeading from './PageHeading.astro';
 import SupportTicketPlaybook from './SupportTicketPlaybook.astro';
-import SupportBuyingGuide from './SupportBuyingGuide.astro';
 
 interface Props {
   titleId?: string;
@@ -78,7 +77,6 @@ const heading = title?.trim() || c.title;
       }
     </ul>
 
-    {showTicketTips ? <SupportBuyingGuide /> : null}
     {showTicketTips ? <SupportTicketPlaybook /> : null}
   </div>
 </section>

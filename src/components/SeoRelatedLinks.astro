@@ -16,19 +16,19 @@ interface Props {
 }
 
 const defaultLinks: LinkItem[] = [
-  { href: ROUTES.products, label: 'Shop Squad hack products' },
-  { href: '/blog/squad-hacks-features/', label: 'Squad cheats list (2026)' },
-  { href: '/blog/squad-modes-guide/', label: 'Mode & Gorodok glossary' },
-  { href: '/products/squad-hacks/pro/', label: 'Buy Pro ESP & script' },
-  { href: '/products/squad-hacks/utilities/', label: 'Compare utilities' },
+  { href: ROUTES.products, label: 'Shop Hunger hack products' },
+  { href: '/blog/hunger-hacks-features/', label: 'Hunger cheats list (2026)' },
+  { href: '/blog/hunger-modes-guide/', label: 'Mode & Hunger maps glossary' },
+  { href: '/products/hunger-hacks/pro/', label: 'Buy Pro ESP & script' },
+  { href: '/products/hunger-hacks/utilities/', label: 'Compare utilities' },
   { href: ROUTES.blog, label: 'Buy guides & setup tips' },
   { href: ROUTES.faq, label: 'Pre-purchase FAQ' },
   { href: ROUTES.reviews, label: 'Buyer reviews' },
 ];
 
-const { title = 'Shop Squad hacks & guides', links = defaultLinks, class: className } =
+const { title = 'Shop Hunger hacks & guides', links = defaultLinks, class: className } =
   Astro.props;
-const checkout = checkoutPath('squad');
+const checkout = checkoutPath('hunger');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

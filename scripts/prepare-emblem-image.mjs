@@ -1,5 +1,5 @@
 /**
- * Remove flat / dark backgrounds from navbar emblem source → squad-emblem.webp
+ * Remove flat / dark backgrounds from navbar emblem source → hunger-emblem.webp
  * Usage: npm run brand:emblem — or node scripts/prepare-emblem-image.mjs [inputPath]
  */
 import sharp from 'sharp';
@@ -7,12 +7,12 @@ import { existsSync, renameSync, unlinkSync } from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const defaultInput = path.join(root, 'public/images/brand/squad-emblem-source.png');
+const defaultInput = path.join(root, 'public/images/brand/hunger-emblem-source.png');
 const cliInput = process.argv[2];
 const input = cliInput ? path.resolve(root, cliInput) : defaultInput;
-const outPng = path.join(root, 'public/images/brand/squad-emblem-source.png');
-const outWebp = path.join(root, 'public/images/brand/squad-emblem.webp');
-const tmpPng = path.join(root, 'public/images/brand/squad-emblem-source.transparent.tmp.png');
+const outPng = path.join(root, 'public/images/brand/hunger-emblem-source.png');
+const outWebp = path.join(root, 'public/images/brand/hunger-emblem.webp');
+const tmpPng = path.join(root, 'public/images/brand/hunger-emblem-source.transparent.tmp.png');
 
 if (!existsSync(input)) {
   console.error('Missing input:', input);

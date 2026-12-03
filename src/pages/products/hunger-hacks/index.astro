@@ -8,17 +8,15 @@ import { breadcrumbSchema, itemListSchema, webPageSchema } from '../../../utils/
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import CatalogCard from '../../../components/CatalogCard.astro';
 import ProductHubCompare from '../../../components/ProductHubCompare.astro';
-import SquadCheatVsLegit from '../../../components/SquadCheatVsLegit.astro';
-import SeoRelatedLinks from '../../../components/SeoRelatedLinks.astro';
 import { productPath } from '../../../utils/path';
 import { cheatTierIcons, productCategoryIcons } from '../../../data/sectionIcons';
 import PageHeading from '../../../components/PageHeading.astro';
 import type { ProductPage } from '../../../data/products';
 import type { IconName } from '../../../components/icons/types';
 
-const seo = resolvePageSeo('/products/squad-hacks/');
-const seoEntry = getPageSeoEntry('/products/squad-hacks/');
-const hubH1 = seoEntry?.h1 ?? 'Buy Squad Cheats — Compare Lite ESP & Pro Aimbot';
+const seo = resolvePageSeo('/products/hunger-hacks/');
+const seoEntry = getPageSeoEntry('/products/hunger-hacks/');
+const hubH1 = seoEntry?.h1 ?? 'Buy Hunger Hacks: Compare Lite ESP vs Pro Aimbot';
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -74,7 +72,7 @@ const hubBuyLabels: Record<string, string> = {
     webPageSchema({
       name: hubH1,
       description: seo.description,
-      url: '/products/squad-hacks/',
+      url: '/products/hunger-hacks/',
     }),
     breadcrumbSchema(breadcrumbs),
     itemListSchema(
@@ -92,11 +90,11 @@ const hubBuyLabels: Record<string, string> = {
       <header class="products-hub__hero products-hub__hero--ref mt-6 max-w-3xl">
         <PageHeading title={hubH1} variant="page" class="page-heading--products-hub" />
         <p class="products-hub__hero-lede mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-          Lite and Pro sit here with HWID spoofer, UGC, loadout preview, and Cloud DMA. Each card links to its own
-          checkout. Need the full module list? See the{' '}
-          <a href="/blog/squad-hacks-features/" class="text-primary hover:underline">cheats list</a>. Unsure what we
-          mean by mode names on the cards? Read the{' '}
-          <a href="/blog/squad-modes-guide/" class="text-primary hover:underline">mode glossary</a>.
+          Buy Hunger cheats with Lite zombie and chest ESP or Pro humanized aim—same combat checkout. HWID Spoofer, UGC, Skin
+          Changer and Cloud DMA (DMA vs external) each use separate checkout.
+        </p>
+        <p class="products-hub__hero-note mt-3 text-sm font-medium text-muted-foreground">
+          Lite &amp; Pro share the same checkout · Spoofer, UGC, Skin Changer and Cloud DMA are separate
         </p>
       </header>
 
@@ -125,13 +123,8 @@ const hubBuyLabels: Record<string, string> = {
           }
       </div>
 
-      <SquadCheatVsLegit class="mt-14 md:mt-16" />
-
       <ProductHubCompare class="mt-14 md:mt-16" />
 
-      <div class="mt-14">
-        <SeoRelatedLinks />
-      </div>
     </div>
   </section>
 </BaseLayout>

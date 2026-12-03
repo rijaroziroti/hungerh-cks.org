@@ -5,11 +5,11 @@ import { resolvePageSeo } from '../config/seo';
 import { getPageSeoEntry } from '../config/pageSeo';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ContactSupportSection from '../components/ContactSupportSection.astro';
+import SupportTrustSection from '../components/SupportTrustSection.astro';
 import { breadcrumbSchema, organizationSchema, webPageSchema } from '../utils/schema';
-import SeoRelatedLinks from '../components/SeoRelatedLinks.astro';
 const seo = resolvePageSeo('/support/');
 const supportSeo = getPageSeoEntry('/support/');
-const supportH1 = supportSeo?.h1 ?? 'Squad Hack Support — Loader Setup After Checkout';
+const supportH1 = supportSeo?.h1 ?? 'Hunger Hack Support — Loader Setup After Checkout';
 ---
 
 <BaseLayout
@@ -37,8 +37,5 @@ const supportH1 = supportSeo?.h1 ?? 'Squad Hack Support — Loader Setup After C
     />
   </div>
   <ContactSupportSection titleId="support-page-title" title={supportH1} showTicketTips />
-
-  <div class="mx-auto max-w-6xl px-5 pb-16">
-    <SeoRelatedLinks />
-  </div>
+  <SupportTrustSection />
 </BaseLayout>

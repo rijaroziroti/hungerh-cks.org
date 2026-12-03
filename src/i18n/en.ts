@@ -6,11 +6,11 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Squad Hacks',
-    domain: 'cheatssquad.net',
-    title: 'Squad Hacks 2026 | ESP & Aimbot PC',
+    name: 'Hunger Hacks',
+    domain: 'hungerhacks.org',
+    title: 'Hunger Cheats 2026 | ESP, Radar & Aim PC',
     description:
-      'ESP, wallhack, radar, and Pro aim tools for Squad on PC. Compare Lite and Pro, check status after patches, and get the loader running before you queue.',
+      'Buy Hunger ESP, wallhack, and Pro aim tools on Windows. Compare Lite and Pro, read status after patches, then run the loader once before you queue.',
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
@@ -23,15 +23,17 @@ export const en: Translations = {
   ],
   hero: {
     status: 'Loader build is live',
+    statusPill: 'Hunger cheats · Check live status',
+    statusPillHref: '/status/',
     eyebrow: '',
-    title: 'Squad Hacks for PC: ESP, Aim Help & Patch Updates',
+    title: 'Hunger Hacks for PC: ESP, Wallhack & Aim Help',
     subtitle:
-      'Boxes, radar, spawn callouts, and optional aim help on Windows. Pick Lite or Pro, glance at status after a patch, and run through setup once before your first pub.',
+      'Explore Hunger cheats for Windows PC, featuring player ESP, radar, and optional soft aim. Choose between Lite and Pro, explore available features, check compatibility and update status after every game patch, and find the setup information you need before getting started.',
     ctaPrimary: 'Get access',
     ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
     ctaDiscord: 'Shop products',
-    modesLabel: 'Squad game modes',
-    modes: ['combined arms', 'public servers', 'Invasion', 'Jensen’s Range'],
+    modesLabel: 'Hunger game modes',
+    modes: ['live matches', 'public servers', 'objective playlists', 'Hunger practice range'],
     metrics: [
       { label: 'Stream-safe', strong: 'Yes' },
       { label: 'Patch speed', strong: '<24h' },
@@ -41,12 +43,18 @@ export const en: Translations = {
   },
   features: {
     eyebrow: 'Features',
-    title: 'What ships with Lite and Pro',
-    subtitle: 'Pick Lite for info on screen, Pro if you want fight help too. Pay once, pull updates from the portal when Squad patches.',
+    title: 'What you buy in one hunger hacks package',
+    subtitle:
+      'Zombie and mob ESP, chest and loot filters, humanized aim, 2D radar, and streamproof menu—tiered checkout, portal delivery, patch-ready builds.',
+    footerLinks: [
+      { href: '/products/hunger-hacks/pro/', label: 'See Pro feature list', primary: true },
+      { href: '/blog/hunger-loot-esp/', label: 'Loot ESP guide' },
+      { href: '/products/hunger-hacks/', label: 'Jump to products' },
+    ],
     items: [
       {
-        title: 'Script / movement assist',
-        subtitle: 'Help in fights, not obvious snaps.',
+        title: 'Soft aim & combat assist',
+        subtitle: 'Help in fights without obvious snaps.',
         desc: 'Smoothing, FOV caps, bone priority, and recoil profiles you tune yourself. Keep it tame on public servers.',
         bullets: [
           'Script with smoothing and FOV circle limits',
@@ -55,39 +63,39 @@ export const en: Translations = {
           'Player profiles for rifleman, medic, and marksman role profiles',
           'Humanized delay sliders and visibility checks',
         ],
-        tags: ['Squad script', 'movement assist', 'movement macro Squad', 'speed assist Squad', 'recoil control macros'],
+        tags: ['Hunger soft aim', 'aim assist', 'recoil control', 'combat assist', 'pro tier'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1',
       },
       {
         title: 'Player ESP',
-        subtitle: 'See squads before they swing.',
-        desc: 'Player ESP that stays readable in hot zones and endgame caps.',
+        subtitle: 'See them before they swing.',
+        desc: 'Player ESP that stays readable in hot drops, POI fights, and endgame circles.',
         bullets: [
           'Boxes, skeletons, names and distance',
-          'Health and distance readouts',
-          'Team filters and distance caps',
+          'Mob, zombie, infected and bot ESP',
+          'Health and distance readouts with team filters',
         ],
-        tags: ['Squad esp', 'player esp', 'spawn timer esp', 'loot esp', 'minimap awareness'],
+        tags: ['Hunger esp', 'zombie esp', 'mob esp', 'player esp', 'pve esp'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1',
       },
       {
-        title: 'FOB timer & supply ESP',
-        subtitle: 'Know the zone and the loot.',
-        desc: 'Spawn wave timers, ammo crate pings, and loot filters so you are not guessing during redeploy or first cap.',
+        title: 'Raid loot & extraction ESP',
+        subtitle: 'Chests, filters, exfil.',
+        desc: 'Chest, armor crate, and ammo pings with loot-rarity filters, plus extraction and quest markers for raid nights.',
         bullets: [
-          'Spawn and objective countdown callouts',
-          'Ammo crate and incap player tags',
-          'Loot filtered by what you actually need',
+          'Chest, armor crate and ammo crate ESP',
+          'Loot rarity filter and trap highlights',
+          'Extraction and quest markers on rotate',
         ],
-        tags: ['spawn timer esp', 'loot esp', 'supply crate esp', 'squad rotate', 'zone timer'],
+        tags: ['chest esp', 'extraction esp', 'loot filter esp', 'quest esp', 'raid esp'],
         bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-2',
       },
       {
         title: 'Recoil control macros / Timing precision',
         subtitle: 'Keep the beam on target.',
-        desc: 'Recoil help with per-role profiles. Start low and bump up after Jensen’s Range tests.',
+        desc: 'Recoil help with per-role profiles. Start low and bump up after Hunger practice range tests.',
         bullets: ['Per-role recoil profiles', 'Smoothing you can dial back', 'Saved presets in the portal'],
-        tags: ['recoil control macros', 'recoil squad', 'm4 spray', 'aim profiles', 'pro tier'],
+        tags: ['recoil control macros', 'recoil hunger', 'm4 spray', 'aim profiles', 'pro tier'],
         bento: 'sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-2',
       },
       {
@@ -100,28 +108,28 @@ export const en: Translations = {
           'Trigger Bot: Fire when the crosshair lands on a target',
           'Stream Proof: Hide overlays from OBS capture',
         ],
-        tags: ['Squad radar', '2d radar Squad', 'radar Squad', 'skin changer', 'trigger bot'],
+        tags: ['Hunger radar', '2d radar Hunger', 'radar Hunger', 'skin changer', 'trigger bot'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-3',
       },
       {
-        title: 'Public server presets',
-        subtitle: 'Load, queue, done.',
-        desc: 'Save ESP and aim profiles for invasion and pubs so you are not rebuilding sliders every night.',
+        title: 'Queue presets & auto-play helpers',
+        subtitle: 'Load a profile, queue, play.',
+        desc: 'Save ESP and aim profiles per playlist so you are not rebuilding sliders every night.',
         bullets: [
           'Per-mode distance and FOV defaults',
           'Conservative public server starter preset',
           'Cloud backup in the buyer portal',
           'Quick reset after patch days',
         ],
-        tags: ['public-server preset', 'invasion', 'public servers', 'portal config', 'squad presets'],
+        tags: ['public-server preset', 'objective playlists', 'public servers', 'portal config', 'hunger presets'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-3',
       },
       {
-        title: 'Stream Proof',
-        subtitle: 'For streamers.',
-        desc: 'Keep overlays on your monitor while capture software records a clean game feed.',
-        bullets: ['OBS and Game Bar safe modes', 'Toggle stream proof per module', 'Test checklist in portal docs'],
-        tags: ['obs safe', 'stream proof', 'capture hide'],
+        title: 'Streamproof menu',
+        subtitle: 'OBS-safe capture.',
+        desc: 'Streamproof menu toggles keep ESP on your display while OBS or Game Bar records a clean Hunger feed.',
+        bullets: ['OBS-safe hunger overlays', 'Per-module streamproof menu', 'Test capture before you go live'],
+        tags: ['obs safe hunger', 'streamproof menu', 'stream proof', 'capture hide'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-1 lg:row-start-5',
       },
       {
@@ -144,15 +152,15 @@ export const en: Translations = {
   },
   whyUs: {
     eyebrow: 'Why us',
-    title: 'Why buyers stick with cheatssquad.net',
+    title: 'Why people keep buying from hungerhacks.org',
     subtitle:
-      'Dead loaders and maxed sliders get people banned. We post status when patches land, ship calm defaults, and reply to tickets with steps that work.',
-    usLabel: 'Squad Hacks',
+      'Dead loaders and cranked sliders get accounts flagged. We post status when patches drop, ship sane defaults, and answer tickets with real steps.',
+    usLabel: 'Hunger Hacks',
     otherLabel: 'Typical provider',
     rows: [
       {
         title: 'Patch-day loader updates',
-        desc: 'We push builds within hours of Squad patches. Glance at status before you queue.',
+        desc: 'We push builds within hours of Hunger patches. Glance at status before you queue.',
       },
       {
         title: 'Humanized aim & delays',
@@ -160,26 +168,26 @@ export const en: Translations = {
       },
       {
         title: 'Real live support',
-        desc: 'Open a ticket for loader setup, configs and HWID resets—real staff, not copy-paste FAQ replies.',
+        desc: 'Ticket us for loader setup, configs, or HWID resets. Real staff, not copy-paste FAQ replies.',
       },
       {
         title: 'External loader + stream proof',
-        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the Squad process like legacy providers still sell.',
+        desc: 'External loader with OBS-safe modes. No injecting DLLs into the Hunger process like some older shops still push.',
       },
       {
         title: 'Cloud preset sync',
-        desc: 'Weapon, ESP and per-server profiles backup to the portal—same sliders on any PC without rebuilding from scratch.',
+        desc: 'Weapon, ESP, and per-queue profiles sync in the portal. Same sliders on any PC without starting over.',
       },
       {
         title: 'HWID reset & license moves',
-        desc: 'HWID clears and machine transfers handled through Support tickets—most providers lock one rig or charge for every swap.',
+        desc: 'HWID clears and machine moves go through support. A lot of sellers lock one PC or charge per swap.',
       },
     ],
     metrics: [
       {
         value: '<24h',
         title: 'Patch turnaround',
-        desc: 'Average time to ship a loader build after major Squad or anti-cheat changes.',
+        desc: 'Average time to ship a loader build after major Hunger or anti-cheat changes.',
       },
       {
         value: '24/7',
@@ -189,7 +197,7 @@ export const en: Translations = {
       {
         value: '300+',
         title: 'Active users',
-        desc: 'Squad PC players running ESP, aim assist and utilities from cheatssquad.net.',
+        desc: 'Hunger PC players running ESP, aim assist and utilities from hungerhacks.org.',
       },
     ],
   },
@@ -216,21 +224,21 @@ export const en: Translations = {
       },
       {
         step: 'Step 3',
-        title: 'Verify status & play Squad',
-        desc: 'Check the live status banner, launch Squad, and play with cloud-backed profiles saved in the portal.',
+        title: 'Verify status & play Hunger',
+        desc: 'Check the live status banner, launch Hunger, and play with cloud-backed profiles saved in the portal.',
       },
     ],
   },
   compatibility: {
     eyebrow: 'Platform support',
     title: 'Runs on your rig.',
-    subtitle: 'Check the live status banner before launching Squad after updates.',
-    items: ['Windows 10 & 11', 'Squad', 'Easy Anti-Cheat (EAC) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
+    subtitle: 'Check the live status banner before launching Hunger after updates.',
+    items: ['Windows 10 & 11', 'Hunger', 'Easy Anti-Cheat (EAC) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
   },
   cheats: {
     eyebrow: 'Combat access',
-    title: 'Squad Hacks: Features, Pricing & Access',
-    subtitle: 'Lite is awareness, Pro adds aim and recoil help. Check status before you queue.',
+    title: 'Buy Hunger Cheats: Lite ESP, Pro Aimbot, Prices',
+    subtitle: 'Lite is info on screen. Pro adds aim and recoil help. Glance at status before you queue.',
     viewAll: 'Shop all products',
     explore: 'Get access',
     items: [
@@ -238,9 +246,9 @@ export const en: Translations = {
         badge: 'Available',
         tier: 'Lite',
         name: 'Lite',
-        title: 'Squad Lite — ESP & Radar for PC',
-        desc: 'Player ESP, spawn timers, radar, and FOV. Info on screen without anything moving your crosshair for you.',
-        features: ['Player & spawn timer ESP', 'Radar overlay', 'FOV hack', 'Stream-proof mode'],
+        title: 'Hunger Lite — ESP & Radar for PC',
+        desc: 'Player, mob and zombie ESP, chest markers, loot filters, radar, and FOV—awareness without moving your crosshair.',
+        features: ['Mob & zombie ESP', 'Chest & loot filter ESP', 'Radar overlay', 'Streamproof menu'],
         more: 18,
         href: `${productBase}lite/`,
         variant: 'essential',
@@ -249,9 +257,9 @@ export const en: Translations = {
         badge: 'Popular',
         tier: 'Pro',
         name: 'Pro',
-        title: 'Squad Pro — ESP, Scripts & Combat Tools',
-        desc: 'Everything in Lite plus aim help, target priority, and recoil profiles. The usual pick if you play invasion or pubs most nights.',
-        features: ['All awareness modules', 'Script & movement assist', 'Recoil profiles', 'Target priority'],
+        title: 'Hunger Pro — ESP, Scripts & Combat Tools',
+        desc: 'Lite stack plus humanized aimbot, prediction aim, triggerbot, and recoil profiles for pubs, raids, and PvE pushes.',
+        features: ['Humanized aim & prediction', 'Triggerbot tuning', 'Recoil & no-spread profiles', 'All Lite ESP modules'],
         more: 28,
         href: `${productBase}pro/`,
         variant: 'popular',
@@ -260,7 +268,7 @@ export const en: Translations = {
   },
   products: {
     eyebrow: 'Products',
-    title: 'All Squad Hack Products & Utilities',
+    title: 'All Hunger Hack Products & Utilities',
     subtitle:
       'Combat tiers plus HWID spoofer, UGC, loadout preview, and Cloud DMA. Each page lists what you get before checkout.',
     viewAll: 'Shop all products',
@@ -270,9 +278,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'System utility',
-        title: 'Squad HWID Spoofer — Reset Hardware After Easy Anti-Cheat (EAC) Ban',
+        title: 'Hunger HWID Spoofer — Reset Hardware After Easy Anti-Cheat (EAC) Ban',
         subtitle: 'HWID spoofer for PC after a anti-cheat hardware flag',
-        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the Squad.',
+        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the Hunger.',
         features: [
           'Spoofer & cleanup tools',
           'Serial profile rotation',
@@ -286,9 +294,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'Account recovery',
-        title: 'Squad UGC — Squad Account Recovery',
-        subtitle: 'Appeals for banned Squad accounts',
-        desc: 'Buy Squad UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
+        title: 'Hunger UGC — Hunger Account Recovery',
+        subtitle: 'Appeals for banned Hunger accounts',
+        desc: 'Buy Hunger UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
         features: [
           'Custom appeal workflows',
           'Dispute automation',
@@ -335,7 +343,7 @@ export const en: Translations = {
   },
   blog: {
     eyebrow: 'Blog',
-    title: 'Squad Hack Buy Guides',
+    title: 'Hunger Hack Buy Guides',
     subtitle: 'Tier picks, ESP tuning, loader setup, and what to do on patch day. Written for buyers, not search bots.',
     latestTitle: 'Guides for buyers',
     latestSubtitle: 'Pick a tier, pay safely, and launch the loader without guessing what each module does.',
@@ -351,43 +359,43 @@ export const en: Translations = {
     items: [
       {
         tag: 'Guides',
-        title: 'Squad console codes vs live-match loaders',
+        title: 'Hunger console codes vs live-match loaders',
         slug: 'cheat-codes',
         image: '/images/blog/cheat-codes.png',
-        desc: 'Debug codes only work when you host the lobby. Learn what actually runs on live combined arms and public servers, and when an external loader makes sense.',
+        desc: 'Debug codes only work when you host the lobby. Learn what actually runs on live live matches and public servers, and when an external loader makes sense.',
         date: 'Aug 20, 2026',
         readTime: '10 min read',
       },
       {
         tag: 'Guides',
-        title: 'From practice commands to live Squad ESP & script',
+        title: 'From practice commands to live Hunger ESP & script',
         slug: 'console-tips',
         image: '/images/blog/console-tips.png',
-        desc: 'Moving from practice lobbies to public servers? Compare Lite ESP with Pro script options before you buy for live Squad queues.',
+        desc: 'Moving from practice lobbies to public servers? Compare Lite ESP with Pro script options before you buy for live Hunger queues.',
         date: 'Aug 19, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Setup',
-        title: 'How to get Squad hacks working after checkout',
+        title: 'How to get Hunger hacks working after checkout',
         slug: 'use-codes',
         image: '/images/blog/use-codes.png',
-        desc: 'Bought Squad hacks? Portal login, loader download, conservative presets and first-launch checks so your ESP and script run on live combined arms matches.',
+        desc: 'Bought Hunger hacks? Portal login, loader download, conservative presets and first-launch checks so your ESP and script run on live live matches matches.',
         date: 'Aug 18, 2026',
         readTime: '7 min read',
       },
       {
         tag: 'Features',
-        title: 'Cheat features by product: ESP, script, recoil control macros & skins',
-        slug: 'features',
+        title: 'Hunger cheats list: Lite vs Pro features, prices and status',
+        slug: 'hunger-hacks-features',
         image: '/images/blog/features.png',
-        desc: 'Which modules ship on Lite, Pro, and each utility. Player ESP, scripts, radar, FOV, and Loadout preview mapped to the right product page.',
-        date: 'Aug 18, 2026',
-        readTime: '12 min read',
+        desc: 'Hunger cheats list for 2026: Lite and Pro modules, pricing, live status workflow, and links to ban risk and setup guides on PC.',
+        date: 'Nov 21, 2026',
+        readTime: '9 min read',
       },
       {
         tag: 'Guides',
-        title: 'Private loader vs debug commands on live Squad servers',
+        title: 'Private loader vs debug commands on live Hunger servers',
         slug: 'console-cmds',
         image: '/images/blog/console-cmds.png',
         desc: 'Private match admin tools do not work on servers you do not own. Why buyers choose a private loader with ESP and script—tiers, checkout and portal access.',
@@ -396,7 +404,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Squad Lite vs Pro: which tier fits your queues',
+        title: 'Hunger Lite vs Pro: which tier fits your queues',
         slug: 'lite-vs-pro',
         image: '/images/blog/lite-vs-pro.png',
         desc: 'Lite is ESP and radar. Pro adds script, movement assist, and recoil control macros. Side-by-side list before you checkout for invasion or public servers.',
@@ -405,7 +413,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'Squad Pro scripts and recoil control macros explained',
+        title: 'Hunger Pro scripts and recoil control macros explained',
         slug: 'script',
         image: '/images/blog/aimbot.png',
         desc: 'What movement assist, target priority, and timing profiles do on Pro, and how to tune them without obvious snap aim on live servers.',
@@ -414,16 +422,16 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'Squad Lite ESP and radar setup after purchase',
+        title: 'Hunger Lite ESP and radar setup after purchase',
         slug: 'esp',
         image: '/images/blog/esp.png',
-        desc: 'Portal download, first preset, and a Jensen’s Range test before public servers. When Lite is enough and when Pro scripts are worth the upgrade.',
+        desc: 'Portal download, first preset, and a Hunger practice range test before public servers. When Lite is enough and when Pro scripts are worth the upgrade.',
         date: 'Aug 15, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Setup',
-        title: 'Squad FOV widen with ESP on Lite and Pro',
+        title: 'Hunger FOV widen with ESP on Lite and Pro',
         slug: 'fov',
         image: '/images/blog/fov.png',
         desc: 'FOV widening ships on Lite and stays on Pro. How much to push the slider before public server fights start to look unnatural.',
@@ -432,10 +440,10 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Buy Squad Loadout preview / Unlock All utility',
+        title: 'Buy Hunger Loadout preview / Unlock All utility',
         slug: 'skins',
         image: '/images/blog/skins.png',
-        desc: 'Buy Squad Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
+        desc: 'Buy Hunger Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
         date: 'Aug 14, 2026',
         readTime: '6 min read',
       },
@@ -444,16 +452,16 @@ export const en: Translations = {
         title: 'Security patch day checklist before checkout',
         slug: 'security-patch',
         image: '/images/blog/security-patch.png',
-        desc: 'Squad or anti-cheat patch just dropped? Check live status, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
+        desc: 'Hunger or anti-cheat patch just dropped? Check live status, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
         date: 'Aug 13, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy Squad HWID Spoofer after a ban',
+        title: 'Buy Hunger HWID Spoofer after a ban',
         slug: 'hwid',
         image: '/images/blog/hwid.png',
-        desc: 'Hardware flagged after a anti-cheat ban? Buy Squad HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at cheatssquad.net.',
+        desc: 'Hardware flagged after a anti-cheat ban? Buy Hunger HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at hungerhacks.org.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -480,22 +488,22 @@ export const en: Translations = {
         title: 'Security errors vs buying UGC recovery / HWID help',
         slug: 'security-error',
         image: '/images/blog/external.png',
-        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Squad hacks.',
+        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Hunger hacks.',
         date: 'Aug 11, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy external Squad hacks: safer loader delivery',
+        title: 'Buy external Hunger hacks: safer loader delivery',
         slug: 'external',
         image: '/images/blog/external.png',
-        desc: 'Why buyers choose external Squad hacks: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
+        desc: 'Why buyers choose external Hunger hacks: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
         date: 'Aug 11, 2026',
         readTime: '7 min read',
       },
       {
         tag: 'Setup',
-        title: 'Buy stream-proof Squad hacks for creators',
+        title: 'Buy stream-proof Hunger hacks for creators',
         slug: 'stream-proof',
         image: '/images/blog/stream-proof.png',
         desc: 'Test OBS and Discord capture before you go live. Stream-proof modes on Lite and Pro for creators who still need overlays on their own screen.',
@@ -514,7 +522,7 @@ export const en: Translations = {
       { num: '03', label: 'Radar', title: 'Awareness on a compact overlay', desc: 'Minimap-style radar with rotations, objectives and missing-call hints.' },
       { num: '04', label: 'Roles', title: 'Per-player timing profiles', desc: 'Save rifleman, medic, marksman, and machine gunner kits profiles and swap with hotkeys.' },
       { num: '05', label: 'Movement', title: 'FOV and objective awareness', desc: 'FOV widening plus spawn timer callouts so you rotate before ticket bleed without tabbing to the map.' },
-      { num: '06', label: 'Profiles', title: 'Configs for every server type', desc: 'Separate Invasion, public servers and Jensen’s Range presets with cloud backup.' },
+      { num: '06', label: 'Profiles', title: 'Configs for every server type', desc: 'Separate objective playlists, public servers and Hunger practice range presets with cloud backup.' },
     ],
   },
   workflow: {
@@ -532,7 +540,7 @@ export const en: Translations = {
         num: '01',
         phase: 'Before purchase',
         title: 'Check anti-cheat status',
-        desc: 'Read the live banner on cheatssquad.net before you buy or launch.',
+        desc: 'Read the live banner on hungerhacks.org before you buy or launch.',
       },
       {
         num: '02',
@@ -556,7 +564,7 @@ export const en: Translations = {
   },
   fieldNotes: {
     eyebrow: 'Field notes',
-    title: 'Built for how Squad plays.',
+    title: 'Built for how Hunger plays.',
     items: [
       { num: '01', title: 'Patch-day ready', desc: 'Patch notes hit Support and the portal before the official blog—check before you queue for a session.' },
       { num: '02', title: 'Conservative defaults', desc: 'Start with safe smoothing and ESP ranges, then tune up—not the other way around.' },
@@ -565,7 +573,7 @@ export const en: Translations = {
   },
   support: {
     eyebrow: 'Support',
-    title: 'Squad Hacks support',
+    title: 'Hunger Hacks support',
     subtitle: 'Loader, HWID, checkout and account help.',
     channels: [
       {
@@ -580,7 +588,7 @@ export const en: Translations = {
         title: 'Products',
         desc: 'Compare utilities, features, and checkout paths before you buy.',
         linkLabel: 'View products',
-        href: '/products/squad-hacks/',
+        href: '/products/hunger-hacks/',
       },
       {
         icon: 'messageCircle',
@@ -604,7 +612,7 @@ export const en: Translations = {
           num: '01',
           icon: 'target',
           title: 'Pick your plan',
-          desc: 'Open a product on the hub, check live status and feature lists, and choose Lite, Pro, or a utility that fits how you play Squad.',
+          desc: 'Open a product on the hub, check live status and feature lists, and choose Lite, Pro, or a utility that fits how you play Hunger.',
         },
         {
           num: '02',
@@ -619,12 +627,40 @@ export const en: Translations = {
           desc: 'After payment confirms, your buyer portal unlocks the loader, setup guide, and configs. Bookmark the order confirmation link.',
         },
       ],
-      chooseTitle: 'How to choose a Squad hack',
+      chooseTitle: 'How to choose a Hunger hack',
       chooseParagraphs: [
-        'Compare tiers on the <a href="/products/squad-hacks/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
-        'Check <a href="/status/">live status</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after Squad or anti-cheat patches.',
+        'Compare tiers on the <a href="/products/hunger-hacks/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
+        'Check <a href="/status/">live status</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after Hunger or anti-cheat patches.',
         'This support page covers loader delivery and tickets; <a href="/terms/">Terms of Sale</a> explain refunds and license rules. Read the <a href="/blog/buy-guide/">buying guide</a> if your preferred plan shows offline while a new build is in progress.',
       ],
+    },
+    trustSection: {
+      title: 'Why our buyers stay',
+      cards: [
+        {
+          icon: 'instantDelivery',
+          kicker: 'Instant portal',
+          title: 'Worldwide delivery',
+          desc: 'Digital checkout unlocks the buyer portal in every region. No physical shipment—grab the loader when payment clears.',
+        },
+        {
+          icon: 'shield',
+          kicker: 'Status-checked builds',
+          title: 'Secure & reliable',
+          desc: 'We post loader status after Hunger and EAC patches. Run modules only when the banner shows online on your tier.',
+        },
+        {
+          icon: 'clock',
+          kicker: '< 24h on patch days',
+          title: '24/7 ticket help',
+          desc: 'Real staff for loader, HWID, and checkout tickets. Include order ID, Windows build, and screenshots when you write in.',
+        },
+      ],
+    },
+    checkoutCallout: {
+      body:
+        'Lite and Pro share checkout with zombie ESP, chest markers, humanized aim, and 2D radar. HWID Spoofer, UGC, Skin Changer and Cloud DMA each use separate checkout.',
+      note: 'Lite & Pro share the same checkout · Spoofer, UGC, Skin Changer and Cloud DMA are separate',
     },
     ticketPlaybook: {
       eyebrow: 'Ticket playbook',
@@ -637,9 +673,9 @@ export const en: Translations = {
           num: '01',
           label: 'Before you open a ticket',
           steps: [
-            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a Squad update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a Hunger update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), Squad build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), Hunger build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
@@ -647,9 +683,9 @@ export const en: Translations = {
           num: '02',
           label: 'Loader and in-game issues',
           steps: [
-            'Start the loader before Squad, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
+            'Start the loader before Hunger, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
             'If anti-cheat shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For script or ESP tuning, say which loadout and server type (Invasion, public servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+            'For script or ESP tuning, say which loadout and server type (objective playlists, public servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
           ],
         },
         {
@@ -669,7 +705,7 @@ export const en: Translations = {
           steps: [
             'Use the payment email that matches checkout—portal keys are tied to that address.',
             'If login fails, say whether you completed payment, which product slug you bought, and any SmartScreen or antivirus blockers.',
-            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/squad-hacks/">products hub</a> first.',
+            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/hunger-hacks/">products hub</a> first.',
           ],
         },
         {
@@ -697,22 +733,22 @@ export const en: Translations = {
   },
   faq: {
     eyebrow: 'FAQ',
-    title: 'Squad hacks FAQ: checkout, tiers, and ban risk',
+    title: 'Hunger hacks FAQ: checkout, tiers, and ban risk',
     subtitle: 'Tiers, loader delivery, Windows reqs, and what can get you banned. Short answers, no fluff.',
     items: [
       {
         num: '01',
-        q: 'Where do I check if Squad hacks are online?',
-        a: 'The live status banner is on cheatssquad.net and in the status channel. Always check after a season patch, patch or anti-cheat update.',
+        q: 'Where do I check if Hunger hacks are online?',
+        a: 'The live status banner is on hungerhacks.org and in the status channel. Always check after a season patch, patch or anti-cheat update.',
       },
       {
         num: '02',
         q: 'What happens after I buy?',
-        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Squad.',
+        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Hunger.',
       },
       {
         num: '03',
-        q: 'Can I get banned using third-party Squad hacks?',
+        q: 'Can I get banned using third-party Hunger hacks?',
         a: 'Yes—any modification carries risk. Easy Anti-Cheat (EAC), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
       },
       {
@@ -728,38 +764,78 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at cheatssquad.net/products/squad-hacks with feature lists and checkout via our partner.',
+        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at hungerhacks.org/products/hunger-hacks with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'Squad hacks for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at cheatssquad.net',
-    explore: 'Shop',
-    exploreLinks: [
-      { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
-      { href: '/products/squad-hacks/pro/', label: 'Buy the Pro Squad hacks', ariaLabel: 'Pro tools' },
-      { href: '/products/squad-hacks/', label: 'Shop all products', ariaLabel: 'Products' },
-      { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
-      { href: '/blog/', label: 'Buy guides & tier tips', ariaLabel: 'Blog' },
-      { href: '/faq/', label: 'Pre-purchase FAQ', ariaLabel: 'FAQ' },
+    tagline:
+      'Buy Hunger cheats — ESP, aim assist & utilities for PC. Secure checkout at hungerhacks.org',
+    exploreTitle: 'Explore Hunger cheats pages',
+    exploreLinksLeft: [
+      { href: '/products/hunger-hacks/', label: 'Open products hub for all tiers' },
+      { href: '/products/hunger-hacks/hwid-spoofer/', label: 'Hunger HWID Spoofer page' },
+      { href: '/products/hunger-hacks/unlock-all/', label: 'Skin Changer cosmetics page' },
+      { href: '/products/hunger-hacks/utilities/', label: 'Compare Spoofer, UGC, Skin & Cloud DMA' },
+      { href: '/blog/lite-vs-pro/', label: 'Compare Lite vs Pro tiers' },
+      { href: '/blog/hunger-loot-esp/', label: 'Loot & spawn timer ESP guide' },
+      { href: '/blog/', label: 'Full blog guides archive' },
+      { href: '/reviews/', label: 'Verified buyer reviews' },
+      { href: '/about/', label: 'About Hunger Hacks store' },
+    ],
+    exploreLinksRight: [
+      { href: '/products/hunger-hacks/pro/', label: 'Buy Hunger Pro cheats' },
+      { href: '/products/hunger-hacks/ugc/', label: 'UGC Steam recovery tools' },
+      { href: '/products/hunger-hacks/cloud-dma/', label: 'Cloud DMA loader layer' },
+      { href: '/blog/buy-guide/', label: 'How to buy Hunger cheats' },
+      { href: '/blog/security-patch/', label: 'Hunger patch-day checklist' },
+      { href: '/blog/ban-risk-official/', label: 'Are Hunger cheats safe?' },
+      { href: '/faq/', label: 'Buying FAQ before checkout' },
+      { href: '/forum/', label: 'Buyer forum Q&A threads' },
+      { href: '/support/', label: 'Support delivery & tickets' },
+    ],
+    checkoutCta: 'Go to secure checkout',
+    shop: 'Shop',
+    shopLinks: [
+      { href: '/#features', label: 'What you can buy', scrollTarget: 'features' },
+      { href: '/products/hunger-hacks/', label: 'Buy Hunger cheats' },
+      { href: '/products/hunger-hacks/', label: 'Shop all products' },
+      { href: '/reviews/', label: 'Buyer reviews' },
+      { href: '/blog/buy-guide/', label: 'Buy guides & tier tips' },
+      { href: '/faq/', label: 'Pre-purchase FAQ' },
     ],
     support: 'Support',
+    supportLinks: [
+      { href: '/products/hunger-hacks/', label: 'Hunger products hub' },
+      { href: '/products/hunger-hacks/pro/', label: 'Pro tier feature list' },
+      { href: '/products/hunger-hacks/utilities/', label: 'Utilities compare hub' },
+      { href: '/products/hunger-hacks/hwid-spoofer/', label: 'HWID Spoofer product' },
+      { href: '/blog/buy-guide/', label: 'How to buy Hunger cheats' },
+      { href: '/blog/', label: 'Blog archive' },
+      { href: '/reviews/', label: 'Buyer feedback' },
+      { href: '/forum/', label: 'Buyer Q&A forum' },
+      { href: '/faq/', label: 'Pre-purchase FAQ' },
+      { href: '/status/', label: 'Status verification & editorial' },
+      { href: '/support/', label: 'Ticket help & delivery' },
+    ],
     legal: 'Legal',
-    privacy: 'Privacy Policy',
-    terms: 'Terms & Conditions',
-    about: 'About',
+    legalLinks: [
+      { href: '/about/', label: 'About' },
+      { href: '/privacy/', label: 'Privacy Policy' },
+      { href: '/terms/', label: 'Terms & Conditions' },
+    ],
   },
   legalPages: {
     about: {
       title: 'About Our Cheats Store',
       description:
-        'Meet the team behind cheatssquad.net: Squad Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
+        'Meet the team behind hungerhacks.org: Hunger Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
       sections: [
         {
           heading: 'Who we are',
           paragraphs: [
-            'Squad Hacks (cheatssquad.net) is a buyer-focused storefront for Squad tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
-            'We are not affiliated with the Offworld Industries or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
+            'Hunger Hacks (hungerhacks.org) is a buyer-focused storefront for Hunger tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'We are not affiliated with the the Hunger developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
           ],
         },
         {
@@ -774,38 +850,38 @@ export const en: Translations = {
           heading: 'How buying works',
           paragraphs: [
             'Use Get access on the homepage or product page to open checkout. You will complete payment on our partner checkout, then receive portal access for downloads. Keep your order confirmation email—support tickets ask for that order ID.',
-            'Not sure which feature set to pick? Start with the feature comparison guide on the blog, the features guide for every module, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups on live combined arms matches (ESP tuning, stream-proof overlays, spoofer workflows).',
+            'Not sure which feature set to pick? Start with the feature comparison guide on the blog, the features guide for every module, or the pre-purchase FAQ. Buyer reviews on /reviews/ describe real setups on live live matches matches (ESP tuning, stream-proof overlays, spoofer workflows).',
             'We do not sell loader files through unsolicited DMs or random download links. Only use files from your portal after checkout.',
           ],
         },
         {
-          heading: 'How we update after Squad patches',
+          heading: 'How we update after Hunger patches',
           paragraphs: [
             'season patch days and anti-cheat updates can disable modules until a new build ships. We post status on the homepage banner and in status channel when builds are online, testing, or offline.',
-            'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch day checklist on the blog before you rejoin invasion or public servers.',
+            'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch-day checklist on the blog before you queue again.',
             'Blog posts cover post-patch workflows: checking status, downloading the latest loader, loading conservative presets, and when HWID Spoofer or UGC help applies after a ban.',
           ],
         },
         {
           heading: 'Proof and self-serve answers',
           paragraphs: [
-            'The FAQ answers feature differences, ban risk, Windows/Squad requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
+            'The FAQ answers feature differences, ban risk, Windows/Hunger requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
             'Product pages include gameplay screenshots updated for current seasons. Reviews are labeled by product (Pro, HWID Spoofer, UGC, Loadout preview) so you can read feedback relevant to your purchase.',
           ],
         },
         {
           heading: 'Support',
           paragraphs: [
-            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, Squad session type, and a screenshot of any error text.',
-            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On Squad patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
+            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, Hunger session type, and a screenshot of any error text.',
+            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On Hunger patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
             'For billing or refund policy questions, read the Terms of Sale first—then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).',
           ],
         },
         {
           heading: 'Checkout partner & independence',
           paragraphs: [
-            'Payments and card processing run on our checkout partner’s domain—you leave cheatssquad.net during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
-            'Squad Hacks is not affiliated with Offworld Industries, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
+            'Payments and card processing run on our checkout partner’s domain—you leave hungerhacks.org during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'Hunger Hacks is not affiliated with the Hunger developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
           ],
         },
       ],
@@ -813,41 +889,49 @@ export const en: Translations = {
     brand: {
       title: 'Brand kit & link to us',
       description:
-        'Official cheatssquad.net name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+        'Official hungerhacks.org name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
       sections: [
         {
           heading: 'Site identity',
           paragraphs: [
-            'Brand name: Squad Hacks (storefront on cheatssquad.net). Canonical URL: https://cheatssquad.net/ — always use HTTPS and the squad host (no www).',
-            'One-line description: Squad PC cheats with Lite ESP/radar and Pro script modules, live status after patches, and setup guides before checkout.',
-            'Primary pillar guides to cite: /blog/compare-squad-hacks/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (EAC risk), /faq/ (pre-purchase answers).',
+            'Brand name: Hunger Hacks (storefront on hungerhacks.org). Canonical URL: https://hungerhacks.org/ — always use HTTPS and the hunger host (no www).',
+            'One-line description: Hunger PC cheats with Lite ESP/radar and Pro script modules, live status after patches, and setup guides before checkout.',
+            'Primary pillar guides to cite: /blog/compare-hunger-hacks/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (EAC risk), /faq/ (pre-purchase answers).',
           ],
         },
         {
           heading: 'Preferred anchor text',
           paragraphs: [
-            'Use natural anchors: “Squad Hacks”, “cheatssquad.net”, “Squad Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official Squad” or “undetected forever”.',
-            'When linking to a product, point to /products/squad-hacks/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
+            'Use natural anchors: “Hunger Hacks”, “hungerhacks.org”, “Hunger Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official Hunger” or “undetected forever”.',
+            'When linking to a product, point to /products/hunger-hacks/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
           ],
         },
         {
           heading: 'Logo assets',
           paragraphs: [
             'SVG mark: /logo.svg · PNG icons: /favicon-192.png, /apple-touch-icon.png. Hotlinking is allowed; do not modify colors or stretch aspect ratio.',
-            'For dark backgrounds, use the default logo. Attribute as “Squad Hacks (cheatssquad.net)” when the logo appears in a review, comparison table, or partner page.',
+            'For dark backgrounds, use the default logo. Attribute as “Hunger Hacks (hungerhacks.org)” when the logo appears in a review, comparison table, or partner page.',
           ],
         },
         {
           heading: 'Feeds & discovery',
           paragraphs: [
-            'RSS: /rss.xml · Sitemap: /sitemap-index.xml · Humans file: /humans.txt.',
+            'RSS: /rss.xml · Sitemap: /sitemap-index.xml · Humans: /humans.txt · LLM policy: /llms.txt.',
             'Discord community (buyer support): link only when your audience expects Discord; set PUBLIC_DISCORD_URL or PUBLIC_ORG_SAME_AS if you need a custom profile list in schema.',
+          ],
+        },
+        {
+          heading: 'Backlinks & third-party reviews (E-E-A-T)',
+          paragraphs: [
+            'We welcome honest comparison posts, YouTube setup walkthroughs, and forum write-ups that link to our pillar guides—not checkout gateways under /go/.',
+            'Preferred citations: https://hungerhacks.org/blog/hunger-hacks-features/ (module list), /blog/compare-hunger-hacks/ (tier comparison), /status/ (build banner), and /brand/ for logo usage.',
+            'Send your draft URL to support@hungerhacks.org if you want a quote added to /reviews/. We do not buy PBN links, reciprocal link wheels, or paid keyword stuffing.',
           ],
         },
         {
           heading: 'Partnership contact',
           paragraphs: [
-            'Review copies, comparison listings, and affiliate requests: email support@cheatssquad.net with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'Review copies, comparison listings, and affiliate requests: email support@hungerhacks.org with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
             'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
           ],
         },
@@ -856,12 +940,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for cheatssquad.net: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for hungerhacks.org: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers cheatssquad.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers hungerhacks.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -870,7 +954,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your Squad account password on cheatssquad.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your Hunger account password on hungerhacks.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -891,7 +975,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on cheatssquad.net for retargeting across unrelated websites.',
+            'We do not use advertising cookies on hungerhacks.org for retargeting across unrelated websites.',
           ],
         },
         {
@@ -904,7 +988,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'cheatssquad.net is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+            'hungerhacks.org is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -918,40 +1002,40 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about cheatssquad.net or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about hungerhacks.org or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'cheatssquad.net is not directed at children under 13, and we do not knowingly collect personal information from children. Squad is rated for mature audiences; purchasers must comply with Squad account and local age rules.',
+            'hungerhacks.org is not directed at children under 13, and we do not knowingly collect personal information from children. Hunger is rated for mature audiences; purchasers must comply with Hunger account and local age rules.',
           ],
         },
       ],
     },
     terms: {
-      title: 'Squad Hacks Terms of Sale',
+      title: 'Hunger Hacks Terms of Sale',
       description:
-        'Rules for purchasing Squad hack licenses on cheatssquad.net—delivery, personal use, refunds, ban risk and acceptable product use.',
+        'Rules for purchasing Hunger hack licenses on hungerhacks.org—delivery, personal use, refunds, ban risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using cheatssquad.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using hungerhacks.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
           heading: 'What you purchase',
           paragraphs: [
-            'We sell access to Squad combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the Squad on Windows.',
-            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when Squad or anti-cheat updates.',
+            'We sell access to Hunger combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the Hunger on Windows.',
+            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when Hunger or anti-cheat updates.',
           ],
         },
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. cheatssquad.net does not process or store payment card numbers.',
-            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching Squad.',
+            'Payment and license delivery run on external checkout pages. hungerhacks.org does not process or store payment card numbers.',
+            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching Hunger.',
           ],
         },
         {
@@ -964,14 +1048,14 @@ export const en: Translations = {
           heading: 'Refunds and purchases',
           paragraphs: [
             'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, anti-cheat or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
-            'If the product does not work as described on a supported setup—Squad on Windows 10/11, current loader from the portal, and the live status banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, Squad build, and screenshots or exact error text from the loader.',
+            'If the product does not work as described on a supported setup—Hunger on Windows 10/11, current loader from the portal, and the live status banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, Hunger build, and screenshots or exact error text from the loader.',
             'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
           ],
         },
         {
           heading: 'Availability and risk',
           paragraphs: [
-            'Third-party tools for Squad can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
+            'Third-party tools for Hunger can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
             'Check the homepage status banner before every session. Do not join servers while modules are offline or misaligned after a patch.',
           ],
         },
@@ -990,31 +1074,31 @@ export const en: Translations = {
       ],
     },
     support: {
-      title: 'Squad Hacks live support',
+      title: 'Hunger Hacks live support',
       description:
-        'Get live support for Squad loader errors, HWID Spoofer setup and checkout questions at cheatssquad.net.',
+        'Get live support for Hunger loader errors, HWID Spoofer setup and checkout questions at hungerhacks.org.',
       sections: [
         {
           heading: 'Before you open a ticket',
           paragraphs: [
-            'Check the live status banner on the homepage and in the status channel—especially after a Squad update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live status banner on the homepage and in the status channel—especially after a Hunger update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), Squad build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), Hunger build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
           heading: 'Loader and in-game issues',
           paragraphs: [
-            'Start the loader before Squad, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
+            'Start the loader before Hunger, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
             'If Easy Anti-Cheat (EAC) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For script or ESP tuning, say which loadout and server type (combined arms, Invasion and public servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
+            'For script or ESP tuning, say which loadout and server type (live matches, objective playlists and public servers) you use. Staff can suggest portal presets; they cannot guarantee ban immunity.',
           ],
         },
         {
           heading: 'HWID Spoofer and utilities',
           paragraphs: [
-            'HWID tickets: note whether you are on a fresh Squad account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching Squad.',
-            'UGC tickets: describe ban type (Squad account, Easy Anti-Cheat (EAC), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
+            'HWID tickets: note whether you are on a fresh Hunger account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching Hunger.',
+            'UGC tickets: describe ban type (Hunger account, Easy Anti-Cheat (EAC), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
             'Loadout preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
           ],
         },
@@ -1037,7 +1121,7 @@ export const en: Translations = {
           heading: 'What to expect from support',
           paragraphs: [
             'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
-            'We do not provide ban guarantees, server unbans, or instructions to evade Squad rules. We help with loader delivery, setup, and product behavior described on cheatssquad.net.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade Hunger rules. We help with loader delivery, setup, and product behavior described on hungerhacks.org.',
           ],
         },
       ],
@@ -1047,9 +1131,9 @@ export const en: Translations = {
     skipLink: 'Skip to main content',
     browseCheats: 'Get access',
     browseCheatsMobile: 'Get access',
-    homeAria: 'Squad Hacks home',
-    checkoutAria: 'Get access to Squad Hacks',
-    discordAria: 'Join Squad Hacks community',
+    homeAria: 'Hunger Hacks home',
+    checkoutAria: 'Get access to Hunger Hacks',
+    discordAria: 'Join Hunger Hacks community',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     themeLight: 'Switch to light mode',

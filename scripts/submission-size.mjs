@@ -16,7 +16,21 @@ const skipDirs = new Set([
   'hacksapex-shallow',
   'h-cksapex.net1-main',
   'h-cksapex.net-main',
-  'che-tssquad.net-main',
+  'hungerhacks.org-main',
+  'hungerh-cks.org-main',
+  'buyche-tscs2.net-main',
+  'buyr6che-ts.net-main',
+  'buyr6cheats.net-main',
+  'buyt-rkovcheats.net-main',
+  'buywarzonecheats.net-main',
+  'che-tsarcraiders.com',
+  'h-cksapex-work',
+  'h-cksrobrun-temp',
+  'h-cksrobrun.net1-main',
+  'h-cksrobrun.net2-main',
+  'h-cksvalorant.net-main',
+  'lolche-ts.net-main',
+  'warthunder-cheats.com',
 ]);
 const maxBytes = Number(process.env.SUBMISSION_MAX_FILE_BYTES) || 100 * 1024 * 1024;
 

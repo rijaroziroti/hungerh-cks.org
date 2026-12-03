@@ -31,9 +31,30 @@ config/seo.local.env
 # local IDE / agent (omit from course submissions)
 .cursor/
 
-# Other-game reference clones (not part of Squad deploy / course submission)
+# Other-game reference clones — never submit inside this repo
 source-hacksapex/
 hacksapex-shallow/
 h-cksapex.net1-main/
 h-cksapex.net-main/
 che-tssquad.net-main/
+buyche-tscs2.net-main/
+buyr6che-ts.net-main/
+buyr6cheats.net-main/
+buyt-rkovcheats.net-main/
+buywarzonecheats.net-main/
+h-cksrobrun.net1-main/
+h-cksrobrun.net2-main/
+h-cksrobrun-temp/
+h-cksvalorant.net-main/
+h-cksapex-work/
+lolche-ts.net-main/
+che-tsarcraiders.com/
+warthunder-cheats.com/
+
+# Generated at build (finalize-sitemap.mjs) — optional in git
+public/sitemap-index.xml
+public/sitemap.xml
+public/sitemap-pages.xml
+public/sitemap-blog.xml
+public/sitemap-forum.xml
+public/sitemap-0.xml

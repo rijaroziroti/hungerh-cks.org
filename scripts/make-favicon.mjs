@@ -1,5 +1,5 @@
 /**
- * Generate favicon + logo assets from public/brand/squad-favicon-source.png
+ * Generate favicon + logo assets from public/brand/hunger-favicon-source.png
  * Run: npm run brand:icons
  */
 import sharp from 'sharp';
@@ -8,9 +8,9 @@ import path from 'node:path';
 
 const root = process.cwd();
 const candidates = [
-  path.join(root, 'public/brand/squad-favicon-source.png'),
-  path.join(root, 'public/brand/squad-favicon-source.jpg'),
-  path.join(root, 'public/brand/squad-favicon-source.jpeg'),
+  path.join(root, 'public/brand/hunger-favicon-source.png'),
+  path.join(root, 'public/brand/hunger-favicon-source.jpg'),
+  path.join(root, 'public/brand/hunger-favicon-source.jpeg'),
 ];
 const fromEnv = process.env.BRAND_ICON_SOURCE?.trim();
 const existing = candidates.filter((p) => existsSync(p));
@@ -80,19 +80,19 @@ async function loadBrandRaster(inputPath) {
 }
 
 if (!src || !existsSync(src)) {
-  console.error('Missing brand source. Add public/brand/squad-favicon-source.png (or .jpg).');
+  console.error('Missing brand source. Add public/brand/hunger-favicon-source.png (or .jpg).');
   process.exit(1);
 }
 
 const publicDir = path.join(root, 'public');
 mkdirSync(path.join(publicDir, 'brand'), { recursive: true });
 
-const normalizedPng = path.join(publicDir, 'brand/squad-favicon-source.png');
+const normalizedPng = path.join(publicDir, 'brand/hunger-favicon-source.png');
 if (path.resolve(src) !== path.resolve(normalizedPng)) {
   await sharp(src).png().toFile(normalizedPng);
 }
 
-/** Single Squad icon set — no duplicate android-chrome / legacy game files. */
+/** Single Hunger icon set — no duplicate android-chrome / legacy game files. */
 const sizes = [
   ['favicon-16.png', 16],
   ['favicon-32.png', 32],
@@ -145,7 +145,7 @@ writeFileSync(path.join(publicDir, 'favicon.ico'), pngToIco([p16, p32, p48]));
 const png128 = (
   await brand.clone().resize(128, 128, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer()
 ).toString('base64');
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Squad Hacks">
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Hunger Hacks">
   <image href="data:image/png;base64,${png128}" width="128" height="128"/>
 </svg>
 `;
@@ -173,6 +173,6 @@ await brand
   .clone()
   .resize(240, 72, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
   .png()
-  .toFile(path.join(publicDir, 'brand/squad-wordmark.png'));
+  .toFile(path.join(publicDir, 'brand/hunger-wordmark.png'));
 
 console.log('Brand icons generated from', path.relative(root, src));

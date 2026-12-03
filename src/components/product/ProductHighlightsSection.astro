@@ -1,5 +1,6 @@
 ---
 import type { ProductPage } from '../../data/products';
+import { productHub } from '../../data/products';
 import SectionHeader from '../SectionHeader.astro';
 import { Badge } from '@/components/starwind/badge';
 import { Button } from '@/components/starwind/button';
@@ -16,19 +17,19 @@ const checkoutAttrs = externalLinkProps(checkoutHref);
 
 const glanceTitle =
   product.kind === 'tier'
-    ? `${product.name} Squad capabilities`
-    : `${product.tier ?? product.name} capabilities`;
+    ? `${product.name} Hunger cheat capabilities`
+    : `${product.tier ?? product.name} for Hunger`;
 
 const glanceDesc =
   product.kind === 'tier'
-    ? `What ${product.name} focuses on for Squad before you open the full module list.`
-    : `What this utility delivers for Squad before you open the full feature list.`;
+    ? `What ${product.name} focuses on for Hunger before you open the full module list.`
+    : `What this utility delivers for Hunger before you open the full feature list.`;
 
-const highlightPills = product.features.slice(0, 4);
+const highlightPills = product.features.slice(0, 6);
 ---
 
 <section
-  class="product-at-glance border-b border-border bg-muted/10 py-12 md:py-14"
+  class="product-detail-section product-detail-section--center product-detail-section--centered product-at-glance border-b border-border bg-muted/10 py-12 md:py-14"
   aria-labelledby="product-highlights-title"
 >
   <div class="mx-auto max-w-3xl px-5 text-center">
@@ -38,6 +39,7 @@ const highlightPills = product.features.slice(0, 4);
       desc={glanceDesc}
       titleId="product-highlights-title"
       headingLevel="h2"
+      titleStyle="display"
       centered
       class="product-at-glance__header"
     />
@@ -78,10 +80,28 @@ const highlightPills = product.features.slice(0, 4);
       </Button>
       <Button
         as="a"
+        href={productHub.path}
+        variant="outline"
+        size="sm"
+        class="rounded-full border-border/90 bg-background/60 px-4"
+      >
+        Products hub
+      </Button>
+      <Button
+        as="a"
+        href="/blog/buy-guide/"
+        variant="outline"
+        size="sm"
+        class="rounded-full border-border/90 bg-background/60 px-4"
+      >
+        Buy guide
+      </Button>
+      <Button
+        as="a"
         href={checkoutHref}
         variant="primary"
         size="lg"
-        class="product-at-glance__cta rounded-xl px-8"
+        class="product-at-glance__cta rounded-full px-8"
         {...checkoutAttrs}
       >
         Get access

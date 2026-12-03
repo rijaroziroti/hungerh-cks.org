@@ -1,5 +1,5 @@
 {
-  "name": "cheatssquad",
+  "name": "hungerhacks",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -30,7 +30,7 @@
     "start": "node scripts/serve.mjs",
     "astro": "astro",
     "optimize:images": "node scripts/optimize-images.mjs",
-    "media:squad": "node scripts/optimize-images.mjs",
+    "media:hunger": "node scripts/optimize-images.mjs",
     "brand:icons": "node scripts/make-favicon.mjs",
     "brand:emblem": "node scripts/prepare-emblem-image.mjs",
     "env:init": "node scripts/ensure-env.mjs",

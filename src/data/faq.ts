@@ -7,6 +7,7 @@ export type FaqTopic =
   | 'esp'
   | 'scripts'
   | 'safety'
+  | 'status'
   | 'products'
   | 'blog'
   | 'setup';
@@ -29,21 +30,21 @@ function link(text: string, href: string): string {
   return `<a href="${normalizeInternalPath(href)}">${text}</a>`;
 }
 
-const lite = link('Squad Lite (ESP & radar)', productPath('lite'));
-const pro = link('Squad Pro (script & recoil control modules)', productPath('pro'));
-const productsHub = link('Squad hack products', ROUTES.products);
+const lite = link('Hunger Lite (ESP & radar)', productPath('lite'));
+const pro = link('Hunger Pro (script & recoil control modules)', productPath('pro'));
+const productsHub = link('Hunger hack products', ROUTES.products);
 const hwid = link('HWID Spoofer', productPath('hwid-spoofer'));
 const ugc = link('UGC', productPath('ugc'));
 const skin = link('Loadout preview', productPath('unlock-all'));
 const faqPage = link('full FAQ', ROUTES.faq);
 const blog = link('blog guides', ROUTES.blog);
 
-const guideFeatures = link('Squad hacks features guide', blogPostPath('features'));
+const guideFeatures = link('Hunger hacks features guide', blogPostPath('hunger-hacks-features'));
 const guideLiteVsPro = link('feature comparison guide', blogPostPath('lite-vs-pro'));
 const guideEsp = link('ESP and radar setup guide', blogPostPath('esp'));
 const guidePatch = link('Security patch day checklist', blogPostPath('security-patch'));
 const guideBanRisk = link('ban risk guide', blogPostPath('ban-risk-official'));
-const guideBuy = link('how to buy Squad hacks in 2026', blogPostPath('buy-guide'));
+const guideBuy = link('how to buy Hunger hacks in 2026', blogPostPath('buy-guide'));
 const guideExternal = link('external cheat guide', blogPostPath('external'));
 const guideStream = link('stream-proof setup guide', blogPostPath('stream-proof'));
 const guideAdmin = link('in-game console and debug commands guide', blogPostPath('cheat-codes'));
@@ -56,21 +57,21 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'status',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'Where do I check if Squad hacks are online?',
-    a: a('Look at the status banner on cheatssquad.net (and the status channel if you use Discord). Check it after every Squad or EAC patch before you launch the loader.'),
+    q: 'Where do I check if Hunger hacks are online?',
+    a: a('Look at the status banner on hungerhacks.org (and the status channel if you use Discord). Check it after every Hunger or EAC patch before you launch the loader.'),
   },
   {
     id: 'after-buy',
     topic: 'setup',
     icon: 'faqAfterBuy',
     q: 'What happens after I buy?',
-    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Squad, and start the loader before the game so Easy Anti-Cheat (EAC) sees a clean launch order.'),
+    a: a('Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching Hunger, and start the loader before the game so Easy Anti-Cheat (EAC) sees a clean launch order.'),
   },
   {
     id: 'ban-risk',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Can I get banned using Squad hacks?',
+    q: 'Can I get banned using Hunger hacks?',
     a: a('Yes. EAC, server checks, and player reports all play a part, and bans can stick to your account or hardware. Read status, use calm settings, and only proceed if you accept that risk.'),
   },
   {
@@ -78,7 +79,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'setup',
     icon: 'faqPlatforms',
     q: 'Which platforms are supported?',
-    a: a('Squad on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
+    a: a('Hunger on Windows 10 or 11 (64-bit) only. Consoles, macOS, and Linux are not supported.'),
   },
   {
     id: 'license-move',
@@ -98,8 +99,8 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'what-is-esp',
     topic: 'esp',
     icon: 'faqWhatIsEsp',
-    q: 'What is Squad ESP and what does it show?',
-    a: `Player ESP draws boxes, names, health, distance and skeletons through walls and terrain. Spawn timer ESP highlights nearby squads, supply crates, loot tiers, and incap markers. ${lite} covers the full awareness overlay. ${pro} adds aim assist on top. Setup details are in the ${guideEsp}.`,
+    q: 'What is Hunger ESP and what does it show?',
+    a: `Player ESP draws boxes, names, health, distance and skeletons through walls and terrain. Spawn timer ESP highlights nearby hungers, supply crates, loot tiers, and incap markers. ${lite} covers the full awareness overlay. ${pro} adds aim assist on top. Setup details are in the ${guideEsp}.`,
     scopes: ['lite', 'pro'],
   },
   {
@@ -113,7 +114,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'aimbot-esp-wallhack',
     topic: 'esp',
     icon: 'faqEspVsScripts',
-    q: 'What is the difference between aimbot, ESP, and wallhack on Squad?',
+    q: 'What is the difference between aimbot, ESP, and wallhack on Hunger?',
     a: `ESP is the extra boxes, health, distance, spawn timers, and radar stuff on your screen. When people say wallhack, they usually mean that same player ESP through walls. Aimbot and Trigger Bot on ${pro} actually move or click for you based on your sliders. ${lite} is awareness only. More detail in the ${guideLiteVsPro} and ${guideEsp}.`,
   },
   {
@@ -128,7 +129,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'triggerbot-pro',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'What does Trigger Bot do on Squad Pro?',
+    q: 'What does Trigger Bot do on Hunger Pro?',
     a: `Trigger Bot fires when your crosshair is on a valid target, with a delay you set. It is a ${pro} module only—not on ${lite}. Most buyers leave it off until aimbot smoothing feels natural, then add a reaction delay so clicks do not look instant. Details in the ${guideCombo}.`,
     scopes: ['pro'],
   },
@@ -136,29 +137,29 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-wait-cheats',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'How long should I wait after an Squad patch before using cheats?',
-    a: `Wait until the status banner shows green for your tier. Squad and EAC patches can break loaders for hours or days. Grab the new build in the portal, test in Jensen’s Range, then try a quiet pub match. Steps: ${guidePatch}.`,
+    q: 'How long should I wait after an Hunger patch before using cheats?',
+    a: `Wait until the status banner shows green for your tier. Hunger and EAC patches can break loaders for hours or days. Grab the new build in the portal, test in Hunger practice range, then try a quiet pub match. Steps: ${guidePatch}.`,
   },
   {
     id: 'recoil-not-zero',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
     q: 'Is recoil control the same as "no recoil" cheats?',
-    a: `No. ${pro} uses Recoil control macros / Timing precision to pull spray patterns down—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on M4 and AK series traces. Start below max and test per role in Jensen’s Range.`,
+    a: `No. ${pro} uses Recoil control macros / Timing precision to pull spray patterns down—you still aim. Sellers who promise zero recoil often mean 100% compensation, which looks robotic on M4 and AK series traces. Start below max and test per role in Hunger practice range.`,
     scopes: ['pro'],
   },
   {
     id: 'undetected-claims',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are Squad cheats undetected?',
+    q: 'Are Hunger cheats undetected?',
     a: `Nobody can promise permanent undetected access. Easy Anti-Cheat, player reports, and patch-day updates always apply. We publish live status instead of undetected badges. Read the ${guidePatch} and ${guideBanRisk} before you queue public.`,
   },
   {
     id: 'hack-price-hub',
     topic: 'products',
     icon: 'faqAfterBuy',
-    q: 'Where do I see Squad hack prices?',
+    q: 'Where do I see Hunger hack prices?',
     a: `Lite and Pro pricing is on the ${productsHub} before checkout. Plans can change when modules update—always confirm price on the product card the day you buy. Utilities (HWID, UGC, skins, DMA) have separate prices on their pages.`,
   },
   {
@@ -189,8 +190,8 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'no-recoil control',
     topic: 'scripts',
     icon: 'faqWhichTierScripts',
-    q: 'How does Recoil control macros work in Squad?',
-    a: `Recoil macros pull sprays down per role profile. Keep compensation under 100% so your strafes still look normal. Test each main in Jensen’s Range before you queue public.`,
+    q: 'How does Recoil control macros work in Hunger?',
+    a: `Recoil macros pull sprays down per role profile. Keep compensation under 100% so your strafes still look normal. Test each main in Hunger practice range before you queue public.`,
     scopes: ['pro'],
   },
   {
@@ -211,7 +212,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'patch-ready',
     topic: 'safety',
     icon: 'faqUndetected',
-    q: 'Are patch-ready Squad hacks guaranteed?',
+    q: 'Are patch-ready Hunger hacks guaranteed?',
     a: a('No. Patch-ready is the current status on the product page—not a permanent guarantee. Stop if the build shows updating, testing or detected, and never play on your main account while a status is unclear.'),
   },
   {
@@ -226,7 +227,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'products',
     icon: 'faqHwidWhen',
     q: 'When do I need the HWID Spoofer?',
-    a: `Use ${hwid} when a fresh Squad account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
+    a: `Use ${hwid} when a fresh Hunger account gets blocked instantly on one PC but works on another—a hardware-level restriction. It is not for account-only bans; see ${ugc} for appeal workflows instead.`,
     scopes: ['hwid-spoofer'],
   },
   {
@@ -234,14 +235,14 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'safety',
     icon: 'faqHwidWhen',
     q: 'Do I need a new account and a spoofer after a anti-cheat ban?',
-    a: `Usually both: a new Squad account with Squad, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Hunger account with Hunger, plus ${hwid} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: 'ugc-what',
     topic: 'products',
     icon: 'faqUgcWhat',
     q: 'What is UGC?',
-    a: `${ugc} (Unban & Governance Control) is an appeal workspace for Squad / EAC and anti-cheat bans and Squad account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
+    a: `${ugc} (Unban & Governance Control) is an appeal workspace for Hunger / EAC and anti-cheat bans and Hunger account restrictions—custom workflows and case tracking, not a guaranteed unban service.`,
     scopes: ['ugc'],
   },
   {
@@ -256,15 +257,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'external-loader',
     topic: 'products',
     icon: 'faqExternalLoader',
-    q: 'Is the loader injected into the Squad folder?',
-    a: `Squad Hacks runs external with cloud config sync—no files are written into the Squad install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
+    q: 'Is the loader injected into the Hunger folder?',
+    a: `Hunger Hacks runs external with cloud config sync—no files are written into the Hunger install directory. ban risk still applies. See the ${guideExternal} and ${productsHub}.`,
   },
   {
     id: 'blog-vs-cheats',
     topic: 'blog',
     icon: 'faqBlogVsCheats',
-    q: 'Are Jensen’s Range / bot lobby practice the same as Squad hacks?',
-    a: `No. in-game console commands like dev-only debug toggles only work for admins on servers you own or moderate. Paid Squad hacks are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
+    q: 'Are Hunger practice range / bot lobby practice the same as Hunger hacks?',
+    a: `No. in-game console commands like dev-only debug toggles only work for admins on servers you own or moderate. Paid Hunger hacks are separate products for live sessions—see ${lite} and ${pro}, and the ${guideAdmin}.`,
   },
   {
     id: 'blog-setup',
@@ -293,29 +294,29 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: 'plans',
     icon: 'faqWhoPro',
     q: 'Who should buy Pro?',
-    a: `public server players who want script, movement assist, and recoil control macros with ESP and radar already included. Pro is the most popular tier at cheatssquad.net.`,
+    a: `public server players who want script, movement assist, and recoil control macros with ESP and radar already included. Pro is the most popular tier at hungerhacks.org.`,
     scopes: ['pro'],
   },
   {
     id: 'be-update',
     topic: 'safety',
     icon: 'faqBeUpdate',
-    q: 'What should I do after a anti-cheat or Squad update?',
-    a: a('Check cheatssquad.net status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or Jensen’s Range first. The Security patch day checklist covers the full routine.'),
+    q: 'What should I do after a anti-cheat or Hunger update?',
+    a: a('Check hungerhacks.org status and status channel. Do not launch until the banner shows online. Reload your loader, then use conservative presets and test on a private server or Hunger practice range first. The Security patch day checklist covers the full routine.'),
   },
   {
     id: 'security-init',
     topic: 'setup',
     icon: 'faqBeUpdate',
     q: 'Easy Anti-Cheat (EAC) says it failed to initialize—is that a ban?',
-    a: `Usually not. It is most often a broken anti-cheat install, a service conflict or a blocked driver. Run the Squad repair tool, reinstall the anti-cheat module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
+    a: `Usually not. It is most often a broken anti-cheat install, a service conflict or a blocked driver. Run the Hunger repair tool, reinstall the anti-cheat module from the loader folder and restart before assuming a ban. See the ${guideBeInit}; if it is a real ban, check ${ugc}.`,
   },
   {
     id: 'discord-help',
     topic: 'setup',
     icon: 'faqDiscordHelp',
     q: 'How do I get install help?',
-    a: a('Open Support after purchase with your order email, Windows version and Squad build number. Staff walk through loader setup live.'),
+    a: a('Open Support after purchase with your order email, Windows version and Hunger build number. Staff walk through loader setup live.'),
   },
   {
     id: 'server-types',
@@ -344,8 +345,53 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'private-cheats',
     topic: 'safety',
     icon: 'faqPrivateCheats',
-    q: 'What are private Squad hacks?',
-    a: a('Private means per-user keys and maintained builds—not public zip packs. Squad Hacks ships portal delivery for ESP, aim assist and radar tiers.'),
+    q: 'What are private Hunger hacks?',
+    a: a('Private means per-user keys and maintained builds—not public zip packs. Hunger Hacks ships portal delivery for ESP, aim assist and radar tiers.'),
+  },
+  {
+    id: 'dma-vs-external',
+    topic: 'plans',
+    icon: 'faqServerModes',
+    q: 'DMA vs external loader—and what about web radar?',
+    a: `Cloud DMA is hardware onboarding (DMA card, optional second-PC radar)—not a browser tab. ${lite} and ${pro} use our external loader with on-screen mob ESP, chest markers, and 2D radar. See the ${link('DMA vs external guide', '/blog/compare-hunger-hacks/')} before buying web-radar-only tools.`,
+    scopes: ['cloud-dma'],
+  },
+  {
+    id: 'streamproof-menu',
+    topic: 'esp',
+    icon: 'faqWhatIsEsp',
+    q: 'Is the streamproof menu OBS-safe?',
+    a: `Yes—toggle streamproof per module so overlays stay on your monitor while OBS or Game Bar captures a clean feed. Run the portal capture test on ${lite} or ${pro} before you stream.`,
+    scopes: ['lite', 'pro'],
+  },
+  {
+    id: 'misc-mods-scope',
+    topic: 'products',
+    icon: 'faqBanRisk',
+    q: 'Do you sell infinite ammo, fullbright, or instant-hit like other Hunger menus?',
+    a: `${pro} ships recoil help, humanized aim, and triggerbot tuning on top of Lite ESP—we do not market rage weapon exploits (infinite ammo, no spread maxed, fullbright) as immunity from reports. Compare modules on the ${guideFeatures} before checkout.`,
+    scopes: ['pro'],
+  },
+  {
+    id: 'checkout-doorway',
+    topic: 'products',
+    icon: 'faqPrivateCheats',
+    q: 'Why does checkout leave hungerhacks.org?',
+    a: `Payment runs on our partner host with sponsored referral links. Product pages on hungerhacks.org hold the full module list and prices; /go/* pages are convenience redirects with noindex and canonical tags back to the product URL.`,
+  },
+  {
+    id: 'third-party-reviews',
+    topic: 'safety',
+    icon: 'faqPrivateCheats',
+    q: 'Where can I read Hunger Hacks reviews outside this site?',
+    a: `On-site quotes live on ${link('buyer reviews', '/reviews/')}. For third-party posts, cite ${link('brand kit', '/brand/')} and link pillar guides—not leaked loader mirrors. Email support@hungerhacks.org if you published a hands-on review we should list.`,
+  },
+  {
+    id: 'undetected-status-2026',
+    topic: 'status',
+    icon: 'faqBanRisk',
+    q: 'Where do I check undetected Hunger cheats status in 2026?',
+    a: `Open the live ${link('status banner', '/status/')} after Hunger or EAC patches. Undetected means the published build is online for your tier—never launch while the banner is red.`,
   },
   {
     id: 'faq-more',
@@ -430,8 +476,8 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-guide-start',
       topic: 'blog',
       icon: 'faqBlogGuideStart',
-      q: 'Should I use Jensen’s Range or bot lobby practice before live combined arms games?',
-      a: a('No. Private match admin tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate Squad hacks from cheatssquad.net tiers—and carries ban risk.'),
+      q: 'Should I use Hunger practice range or bot lobby practice before live live matches games?',
+      a: a('No. Private match admin tools like dev-only debug toggles only work for admins on servers you own or moderate. Live-server play needs separate Hunger hacks from hungerhacks.org tiers—and carries ban risk.'),
     },
     {
       id: 'blog-guide-tier',
@@ -445,7 +491,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogGuideStatus',
       q: 'Is this guide still valid after a patch?',
-      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each Squad update or major patch.'),
+      a: a('Check the article date and the live status banner. Patch-day articles note when modules change—status channel has the latest build notes after each Hunger update or major patch.'),
     },
   ],
   Setup: [
@@ -460,8 +506,8 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: 'blog-setup-lobby',
       topic: 'blog',
       icon: 'faqBlogSetupLobby',
-      q: 'Should I test on a private server or Jensen’s Range first?',
-      a: a('Yes. Load conservative presets on a low-pop or Jensen’s Range or Jensen’s Range before busy matchmaking or Invasion and public servers lobbies. Tune aim FOV, smoothing and ESP distance caps over several sessions.'),
+      q: 'Should I test on a private server or Hunger practice range first?',
+      a: a('Yes. Load conservative presets on a low-pop or Hunger practice range or Hunger practice range before busy matchmaking or objective playlists and public servers lobbies. Tune aim FOV, smoothing and ESP distance caps over several sessions.'),
     },
   ],
   Features: [
@@ -488,7 +534,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       topic: 'blog',
       icon: 'faqBlogSecVac',
       q: 'Is a Security error always a ban?',
-      a: a('No. Start with Squad repair, a anti-cheat reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
+      a: a('No. Start with Hunger repair, a anti-cheat reinstall and a clean restart. A ban message names the account or hardware; startup errors usually do not.'),
     },
   ],
   Security: [
@@ -522,7 +568,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     topic: 'blog',
     icon: 'faqBlogDefault3',
     q: 'Will settings in this article work next patch?',
-    a: a('Re-check status after every Squad update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
+    a: a('Re-check status after every Hunger update. Portal presets update with patch notes—reload configs instead of copying old sliders.'),
   },
 ];
 
@@ -533,7 +579,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
   const slugHints: SiteFaqItem[] = [];
 
   if (
-    slug === 'squad-hacks-features' ||
+    slug === 'hunger-hacks-features' ||
     slug.includes('map-hack') ||
     slug.includes('esp') ||
     slug.includes('radar') ||
@@ -548,7 +594,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
     });
   }
   if (
-    slug === 'squad-hacks-features' ||
+    slug === 'hunger-hacks-features' ||
     slug.includes('script') ||
     slug.includes('strafe') ||
     slug.includes('recoil control') ||
@@ -596,7 +642,7 @@ export function getBlogFaqs(tag: string, slug: string): SiteFaqItem[] {
 export const compareRows = [
   { feature: 'Player ESP (boxes, names, health)', icon: 'comparePlayerEsp' as const, lite: true, pro: true },
   { feature: 'Skeleton ESP', icon: 'skeletonEsp' as const, lite: true, pro: true },
-  { feature: 'FOB timer & supply ESP', icon: 'lootEsp' as const, lite: true, pro: true },
+  { feature: 'objective timer & supply ESP', icon: 'lootEsp' as const, lite: true, pro: true },
   { feature: 'Radar overlay', icon: 'compareMinimapHack' as const, lite: true, pro: true },
   { feature: 'FOV Hack', icon: 'compareZoomHack' as const, lite: true, pro: true },
   { feature: 'Stream Proof overlay', icon: 'compareStreamproof' as const, lite: true, pro: true },

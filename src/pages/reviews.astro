@@ -6,16 +6,9 @@ import { getPageSeoEntry } from '../config/pageSeo';
 import { breadcrumbSchema, collectionPageSchema } from '../utils/schema';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Icon from '../components/icons/Icon.astro';
-import { Button } from '@/components/starwind/button';
-import { ROUTES } from '../utils/path';
-import { checkoutPath } from '../config/checkout';
-import { externalLinkProps } from '../utils/externalLink';
 import PageHeading from '../components/PageHeading.astro';
 
 import { reviews, getReviewStats, getRatingBreakdown, getReviewProductFilters } from '../data/reviews';
-
-const checkout = checkoutPath('squad');
-const checkoutAttrs = externalLinkProps(checkout);
 
 const seo = resolvePageSeo('/reviews/');
 const seoEntry = getPageSeoEntry('/reviews/');
@@ -26,7 +19,6 @@ const breadcrumbs = [
 const stats = getReviewStats();
 const breakdown = getRatingBreakdown();
 const products = getReviewProductFilters();
-const [featured, ...feed] = reviews;
 
 const initials = (name: string) =>
   name
@@ -39,7 +31,7 @@ const initials = (name: string) =>
 const reviewListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Squad Hacks customer reviews',
+  name: 'Hunger Hacks customer reviews',
   numberOfItems: reviews.length,
   itemListElement: reviews.map((r, index) => ({
     '@type': 'ListItem',
@@ -76,7 +68,7 @@ const reviewListSchema = {
   description={seo.description}
   jsonLd={[
     collectionPageSchema({
-      name: seoEntry?.h1 ?? 'Squad Hacks Reviews — Lite, Pro & Utility Ratings',
+      name: seoEntry?.h1 ?? 'Hunger Hacks Reviews — Lite, Pro & Utility Ratings',
       description: seo.description,
       url: '/reviews/',
     }),
@@ -92,12 +84,13 @@ const reviewListSchema = {
           <div class="reviews-hero__copy">
             <p class="section-header__eyebrow">Verified buyer signal</p>
             <PageHeading
-              title={seoEntry?.h1 ?? 'Squad Hacks Reviews — Lite, Pro & Utility Ratings'}
+              title={seoEntry?.h1 ?? 'Hunger Hacks Reviews — Lite, Pro & Utility Ratings'}
               id="reviews-page-title"
               variant="page"
             />
             <p class="section-header__subtitle mt-3 max-w-xl">
               What buyers said after buying Lite, Pro, HWID Spoofer, UGC, or Loadout preview. No fluff, just setup and patch-day notes.
+              Published a review on your own site or YouTube? Link to our <a href="/brand/">brand kit</a> and email support@hungerhacks.org—we may quote you here.
             </p>
 
             <div class="reviews-filters-block">
@@ -184,109 +177,64 @@ const reviewListSchema = {
       </div>
     </section>
 
-    <section class="mx-auto max-w-6xl px-5" aria-labelledby="reviews-list-title">
-      <div class="reviews-layout">
-        <div>
-          <h2 id="reviews-list-title" class="sr-only">Customer review list</h2>
+    <section class="mx-auto max-w-6xl px-5 pb-16 md:pb-20" aria-labelledby="reviews-list-title">
+      <h2 id="reviews-list-title" class="sr-only">Customer review list</h2>
 
-          {
-            featured && (
-              <article
-                class="reviews-featured"
-                data-review-card
-                data-review-product={featured.product}
-                data-review-rating={featured.rating}
-              >
-                <span class="reviews-featured__mark" aria-hidden="true">“</span>
-                <p class="text-xs font-semibold uppercase tracking-wider text-primary">Featured review</p>
-                <h3 class="reviews-featured__title mt-2">{featured.title}</h3>
-                <p class="reviews-featured__body">{featured.body}</p>
-                <div class="reviews-featured__meta">
-                  <span class="reviews-avatar">{initials(featured.name)}</span>
-                  <div>
-                    <p class="reviews-item__name">{featured.name}</p>
-                    <p class="reviews-item__handle">@{featured.handle}</p>
+      <ul class="reviews-grid">
+        {
+          reviews.map((review) => (
+            <li
+              class="review-card"
+              data-review-card
+              data-review-product={review.product}
+              data-review-rating={review.rating}
+            >
+              <header class="review-card__head">
+                <div class="review-card__identity">
+                  <span class="reviews-avatar" aria-hidden="true">{initials(review.name)}</span>
+                  <div class="min-w-0">
+                    <p class="review-card__name">{review.name}</p>
+                    <p class="review-card__meta">
+                      <span>@{review.handle}</span>
+                      <span aria-hidden="true"> · </span>
+                      <time datetime={review.date}>{review.date}</time>
+                    </p>
                   </div>
-                  <div class="reviews-item__stars" aria-label={`${featured.rating} out of 5 stars`}>
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <span class:list={[i < featured.rating ? '' : 'is-empty']} aria-hidden="true">★</span>
-                    ))}
-                  </div>
-                  <a class="reviews-pill" href={featured.productHref}>{featured.product}</a>
-                  <time class="reviews-pill reviews-pill--muted" datetime={featured.date}>{featured.date}</time>
                 </div>
-              </article>
-            )
-          }
+                <div class="review-card__stars" aria-label={`${review.rating} out of 5 stars`}>
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <span class:list={[i < review.rating ? '' : 'is-empty']} aria-hidden="true">
+                      ★
+                    </span>
+                  ))}
+                </div>
+              </header>
 
-          <ol class="reviews-feed">
-            {
-              feed.map((review) => (
-                <li
-                  class="reviews-item"
-                  data-review-card
-                  data-review-product={review.product}
-                  data-review-rating={review.rating}
-                >
-                  <div class="reviews-item__aside">
-                    <span class="reviews-avatar">{initials(review.name)}</span>
-                    <div>
-                      <p class="reviews-item__name">{review.name}</p>
-                      <p class="reviews-item__handle">@{review.handle}</p>
-                    </div>
-                    <div class="reviews-item__stars" aria-label={`${review.rating} out of 5 stars`}>
-                      {Array.from({ length: 5 }).map((_, i) => (
-                        <span class:list={[i < review.rating ? '' : 'is-empty']} aria-hidden="true">★</span>
-                      ))}
-                    </div>
-                  </div>
-                  <div>
-                    <h3 class="reviews-item__title">{review.title}</h3>
-                    <p class="reviews-item__body">{review.body}</p>
-                    <div class="reviews-item__foot">
-                      {review.verified ? (
-                        <span class="reviews-pill">
-                          <Icon name="shieldCheck" size={12} class="icon-app--primary" />
-                          Verified buy
-                        </span>
-                      ) : null}
-                      <a class="reviews-pill" href={review.productHref}>{review.product}</a>
-                      <time class="reviews-pill reviews-pill--muted" datetime={review.date}>{review.date}</time>
-                    </div>
-                  </div>
-                </li>
-              ))
-            }
-          </ol>
-          <p class="reviews-empty" data-reviews-empty>No reviews match these filters.</p>
-        </div>
+              <div class="review-card__badges">
+                <a class="reviews-pill reviews-pill--product" href={review.productHref}>
+                  {review.product}
+                </a>
+                {
+                  review.verified ? (
+                    <span class="reviews-pill reviews-pill--verified">
+                      <Icon name="shieldCheck" size={12} class="icon-app--primary" aria-hidden="true" />
+                      Verified
+                    </span>
+                  ) : null
+                }
+              </div>
 
-        <aside class="reviews-side">
-          <div class="reviews-side__card">
-            <h2>Shop after you read</h2>
-            <p>Compare Pro ESP/script and utility tools, then checkout for portal access and live support.</p>
-            <div class="reviews-side__actions">
-              <Button as="a" href={checkout} variant="primary" class="w-full justify-center" {...checkoutAttrs}>
-                Get access
-                <Icon name="arrowRight" size={16} />
-              </Button>
-              <Button as="a" href={ROUTES.products} variant="outline" class="w-full justify-center">
-                All products
-              </Button>
-            </div>
-          </div>
-          <div class="reviews-side__card">
-            <h2>Need setup help?</h2>
-            <p>Loader errors and HWID questions go through Support tickets—include your order ID.</p>
-            <div class="reviews-side__actions">
-              <Button as="a" href={ROUTES.support} variant="outline" class="w-full justify-center">
-                Open support
-              </Button>
-            </div>
-          </div>
-        </aside>
-      </div>
+              <p class="review-card__body">{review.body}</p>
+
+              <a href={review.productHref} class="review-card__more">
+                Read full review
+                <Icon name="arrowRight" size={15} aria-hidden="true" />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="reviews-empty" data-reviews-empty>No reviews match these filters.</p>
     </section>
   </div>
-
 </BaseLayout>
